@@ -13,7 +13,9 @@
  * - Datenstand der Register unter jeder Liste.
  */
 
-defined( 'ABSPATH' ) || exit;
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 add_action( 'init', function () {
 	register_post_type( 'ps_study', array(
