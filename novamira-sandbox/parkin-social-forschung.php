@@ -425,13 +425,13 @@ function psf_stand_zeile( $studien ) {
 	$sync  = (string) get_option( 'psf_abgleich_letzter', '' );
 	$ds    = (array) get_option( 'psf_datenstand', array() );
 	if ( $studien && ! empty( $ds['ctgov'] ) ) {
-		$teile[] = 'ClinicalTrials.gov status checked ' . wp_date( 'F j, Y', strtotime( $ds['ctgov'] ) );
+		$teile[] = 'ClinicalTrials.gov status checked ' . gmdate( 'F j, Y', strtotime( $ds['ctgov'] ) );
 	}
 	if ( $studien && ! empty( $ds['ctis'] ) ) {
-		$teile[] = 'EU CTIS checked ' . wp_date( 'F j, Y', strtotime( $ds['ctis'] ) );
+		$teile[] = 'EU CTIS checked ' . gmdate( 'F j, Y', strtotime( $ds['ctis'] ) );
 	}
 	if ( $sync ) {
-		$teile[] = 'list updated ' . wp_date( 'F j, Y', strtotime( $sync ) );
+		$teile[] = 'list updated ' . gmdate( 'F j, Y', strtotime( $sync ) );
 	}
 	return $teile ? '<p class="psf-hinweis">Data as of: ' . esc_html( implode( ' · ', $teile ) ) . '.</p>' : '';
 }
@@ -548,7 +548,7 @@ function psr_block( $att = array() ) {
 	$neu_k = array_key_first( $neu );
 	$max   = max( 1, reset( $r['gebiete'] )['n'] );
 
-	$h  = '<section class="psr" aria-labelledby="psr-t"><p class="psr-kick">Research Review · updated ' . esc_html( wp_date( 'F j, Y', $r['am'] ) ) . '</p>';
+	$h  = '<section class="psr" aria-labelledby="psr-t"><p class="psr-kick">Research Review · updated ' . esc_html( gmdate( 'F j, Y', $r['am'] ) ) . '</p>';
 	$h .= '<h2 id="psr-t">What Parkinson’s research is working on right now</h2>';
 	$h .= '<p class="psr-lede">Of ' . (int) $r['gesamt'] . ' clinical trials we follow, ' . (int) $r['offen'] . ' are recruiting or about to start and ' . (int) $r['p3'] . ' are in phase 3, the last step before approval. The most active fields are ' . esc_html( $geb[ array_keys( $top )[0] ][0] ) . ', ' . esc_html( $geb[ array_keys( $top )[1] ][0] ) . ' and ' . esc_html( $geb[ array_keys( $top )[2] ][0] ) . '.' . ( $neu_k && $neu[ $neu_k ]['neu'] > 1 ? ' The most new trials in the past year started in ' . esc_html( $geb[ $neu_k ][0] ) . '.' : '' ) . '</p>';
 	$h .= '<div class="psr-zahlen"><p><b>' . (int) $r['gesamt'] . '</b> trials followed</p><p><b>' . (int) $r['offen'] . '</b> recruiting or opening soon</p><p><b>' . (int) $r['p3'] . '</b> in phase 3</p></div>';
@@ -566,7 +566,7 @@ function psr_block( $att = array() ) {
 	}
 	$h .= '<div class="psr-zukunft"><div><h3>Next 6 months</h3><p>' . (int) $r['bald_n'] . ' trials are due to finish, according to the registries. Results usually follow months later.</p><ul>';
 	foreach ( $r['bald'] as $b ) {
-		$h .= '<li><a href="' . esc_url( get_permalink( $b['id'] ) ) . '">' . esc_html( get_the_title( $b['id'] ) ) . '</a> <span class="psr-klein">' . esc_html( trim( $b['phase'] . ' · due ' . wp_date( 'M Y', $b['ende'] ), ' ·' ) ) . '</span></li>';
+		$h .= '<li><a href="' . esc_url( get_permalink( $b['id'] ) ) . '">' . esc_html( get_the_title( $b['id'] ) ) . '</a> <span class="psr-klein">' . esc_html( trim( $b['phase'] . ' · due ' . gmdate( 'M Y', $b['ende'] ), ' ·' ) ) . '</span></li>';
 	}
 	$h .= '</ul></div><div><h3>Next 3 years</h3><p>' . (int) $r['drei']['n'] . ' more trials are planned to finish, ' . (int) $r['drei']['p3'] . ' of them in phase 3.';
 	if ( $r['drei']['gebiete'] ) {
