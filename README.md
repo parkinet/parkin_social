@@ -31,9 +31,10 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Schriften kommen aus `porch/fonts/`.
 - Prüfen ohne WordPress: `node tests/calmpark-fenster.mjs [Ordner für Aufnahmen]` (braucht Playwright).
 
-## Logo „Das p am Handlauf“ (Stand 31.12.2026, noch nicht auf dem Server)
+## Logo „Das p am Handlauf“ (seit 31.12.2026 live für alle Besucher)
 - `plugin/module/parkin-social-logo.php` und Ordner `logo/`: Kopf, Fuß, Website-Icon, Browserfarbe, Teilen-Bild der Startseite.
 - Schalter: Option `ps_logo_modus` = `vorschau` (Standard), `live` oder `aus`. In der Vorschau sehen Angemeldete mit Bearbeitungsrecht nach `/?logo=1` das neue Logo, `/?logo=0` schaltet zurück.
+- Steht auf dem Server auf `live`. Zurück: Option auf `aus`, dann WP Super Cache leeren. Sicherung des Kopf-Moduls: `parkin-social-porch-rahmen.php.bak-20261231-logo`.
 - Gespeicherte Einstellungen bleiben unverändert, das Modul filtert nur die Ausgabe. Das Logo im Kopf kommt über den Filter `pspr_logo` aus `parkin-social-porch-rahmen.php`.
 - Prüfen ohne WordPress: `php tests/logo-kopf-fuss.php`. Prüfsummen: `werkzeug/logo-dateien.md5`.
 - Schrift im Logo: Aleo (SIL Open Font License), in Pfade umgewandelt.
