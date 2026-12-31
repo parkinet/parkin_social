@@ -199,3 +199,5 @@ html:has(.cpk-d[open]){overflow:hidden}
 .cpk-top button{min-height:48px}
 .cpk-f .stage.run .scene{min-height:110px;flex-basis:110px}
 }
+/* Der Cookie-Hinweis verdeckt sonst Pause und Ende. Nach der Übung ist er wieder da. */
+body:has(.cpk .stage.run) .cookie-notification{visibility:hidden}
