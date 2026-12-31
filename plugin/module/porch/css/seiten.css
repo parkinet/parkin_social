@@ -1,0 +1,91 @@
+/* Unterseiten im Stil „Hauseingang“. Ergänzt porch.css, passt auch die Bausteine der anderen Module an. */
+#main{margin:0;padding:0}
+.pspt .pspt-b .fr{padding:calc(72 * var(--u)) calc(64 * var(--u)) 72px calc(136 * var(--u))}
+.pspt .bd.pspt-weit{max-width:calc(1000 * var(--u))}
+.pspt .art-b .side{top:calc(60 * var(--u))}
+.pspt .art-b .side a{margin-bottom:0;line-height:1.35}
+.pspt.pspt .pspt-h{position:relative;padding-top:44px;scroll-margin-top:12px}
+.pspt .pspt-h .ks{top:52px}
+.pspt .bd h2:not(.h3){font-family:Aleo,Georgia,serif;font-weight:800;font-size:38px;line-height:1.12;color:#2B3240;margin:44px 0 18px;text-wrap:balance}
+.pspt .bd>h2:first-child{margin-top:0}
+.pspt .bd h3{font-family:Aleo,Georgia,serif;font-weight:800;font-size:25px;line-height:1.25;color:#2B3240;margin:28px 0 10px}
+.pspt .bd .h3 a{padding:0}
+.pspt .bd .fig{max-width:none}
+.pspt .short{max-width:none}
+.pspt-fazit{background:#FFE8AE;padding:30px 34px 14px;margin:44px 0 30px}
+.pspt.pspt .pspt-fazit .pspt-h{padding-top:0}
+.pspt .pspt-fazit .ks{top:8px;margin-left:-34px}
+.pspt .bald,.pspt .pspt-bald{margin:52px 0 10px}
+.pspt .pspt-bald+p{max-width:680px}
+.pspt .alle{margin-top:26px}
+.pspt .sb .src a{display:inline-flex;align-items:center;min-height:48px;color:#2B3240}
+.pspt .sb .src a[aria-current]{text-decoration-thickness:5px}
+.pspt .pspt-balken{margin-top:22px}
+.pspt .pspt-artikel .trow{padding:22px 0}
+.pspt .pspt-artikel .h3{font-size:28px;margin:0 0 6px}
+.pspt .pspt-arzt{max-width:620px;margin-top:14px}
+/* Seitenzahlen */
+.pspt .pspt-blaettern ul,.pspt .psf-seiten{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 0}
+.pspt .pspt-blaettern .page-numbers,.pspt .psf-seiten a,.pspt .psf-seiten span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;padding:0 12px;border:2px solid #2B3240;border-radius:10px;background:#FFFFFF;color:#2B3240;font-weight:700;text-decoration:none}
+.pspt .pspt-blaettern .page-numbers.current,.pspt .psf-seiten span{background:#2B3240;color:#FFFFFF}
+.pspt .pspt-blaettern .page-numbers.dots{border-color:transparent;min-width:24px;padding:0}
+/* Listen ohne Strich davor */
+.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark) li,.pspt .bd li:has(>label,>button){padding-left:0;margin-bottom:0}
+.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark) li::before,.pspt .bd li:has(>label,>button)::before{content:none}
+/* Studien und Publikationen */
+.pspt .psf-filter{gap:16px;margin:0 0 26px;padding:24px;background:#EEF5F7}
+.pspt .psf-filter label{font-size:17px;font-weight:700}
+.pspt .psf-filter :is(input,select){min-height:52px;border:2px solid #2B3240;border-radius:10px;background-color:#FFFFFF;color:#20242A;font-size:18px;font-weight:400}
+.pspt .psf-filter button,.pspt .psv-r button{min-height:52px;padding:0 28px;border:0;border-radius:10px;background:#2B3240;color:#FFFFFF;font:700 18px/1.2 "Atkinson Hyperlegible Next",Arial,sans-serif}
+.pspt .psf-filter button:hover,.pspt .psv-r button:is(:hover,:focus-visible){background:#00596A}
+.pspt .psf-karte{border-top:3px solid #2B3240;padding:18px 0 22px}
+.pspt .psf-karte h3{font-size:23px;margin:8px 0}
+.pspt .psf-karte h3 a{color:#2B3240;text-decoration:underline;text-decoration-thickness:2px}
+.pspt .bd :is(.psf-kopf,.psf-meta,.psf-quelle,.psf-hinweis){font-size:17px;color:#20242A;margin:4px 0}
+.pspt .psf-quelle a{display:inline-flex;align-items:center;min-height:44px}
+.pspt :is(.psf-status,.psf-beleg){padding:3px 10px;border-radius:6px;background:#DDECF2;color:#2B3240}
+.pspt .psf-offen{background:#FFE8AE;color:#2B3240}
+/* Einordnung auf Studien- und Publikationsseiten */
+.pspt .psk{background:#EEF5F7;border:0;border-radius:0;padding:30px 34px;margin:24px 0}
+.pspt .psk .psk-titel{margin-top:0}
+.pspt .psk-chips li{background:#DDECF2;border-radius:6px;color:#2B3240}
+/* This week */
+.pspt .psw-lage{background:#FFE8AE;border-radius:0;padding:30px 34px}
+.pspt .psw-lage h2{margin-top:0;font-size:32px}
+.pspt .psw-top li{background:none;border-radius:0;border-top:2px solid #8E8E8A;padding:20px 0}
+.pspt .psw-top a{color:#2B3240;min-height:48px;font-size:22px}
+.pspt .psw-n{color:#7A4A2E;font-family:Aleo,Georgia,serif;font-weight:800;font-size:30px}
+.pspt :is(.psw-m,.psw-q){color:#20242A;font-size:17px}
+/* Suche und Videoseite */
+.pspt .psv{max-width:none;margin:0}
+.pspt .psv-l{font-size:20px}
+.pspt .psv-r input{min-height:56px;border:3px solid #2B3240;border-radius:10px;background:#FFFFFF;font-size:19px}
+.pspt .psv-r button{min-height:56px}
+.pspt .psv-f .psv-hint,.pspt .psv>.psv-hint{opacity:1;color:#20242A;font-size:17px;max-width:680px;margin-top:12px;text-align:left}
+.pspt .bd .psv-k{background:#EEF5F7;border-radius:0;padding:18px 20px}
+.pspt .psv-k a{color:#2B3240}
+.pspt .psv-k img{border-radius:6px}
+.pspt .psv-m{font-size:17px;color:#7A4A2E;font-weight:700}
+.pspt .psv-player{border-radius:10px;max-width:860px}
+.pspt .psv-player .psv-load{border-radius:10px;font-family:inherit}
+.pspt .psv-player .psv-hint,.pspt .psv-player .psv-hint a{color:#FFFFFF}
+.pspt .psv-note{background:#FFE8AE;border:0;border-radius:0;padding:22px 26px}
+@media (max-width:1179px){
+.pspt .pspt-b .fr{padding:44px 20px 48px 54px}
+.pspt .bd.pspt-weit{max-width:860px}
+.pspt .bd h2:not(.h3){font-size:31px}
+.pspt .bd h3{font-size:23px}
+.pspt.pspt .pspt-h{padding-top:30px}
+.psp.pspt .pspt-h .ks{left:-42px!important;top:36px}
+.pspt-fazit{padding:22px 20px 8px}
+.psp.pspt .pspt-fazit .ks{display:none}
+.pspt :is(.psk,.psw-lage){padding:22px 20px}
+.pspt .psw-lage h2{font-size:26px}
+}
+@media (max-width:600px){
+.pspt .psf-filter{padding:18px 16px}
+.pspt .psf-filter :is(label,button){width:100%}
+.pspt .bd :is(p,li,h2,h3,a){overflow-wrap:break-word}
+}
+.pspr-hinweis{position:fixed;right:12px;bottom:12px;z-index:60;margin:0;padding:10px 16px;border-radius:10px;background:#FFE8AE;color:#2B3240;font:700 16px/1.4 "Atkinson Hyperlegible Next",Arial,sans-serif}
+.pspr-hinweis a{color:#2B3240;text-decoration:underline}

@@ -276,3 +276,24 @@ body:has(.psp){overflow-x:clip}
 .psp .srch input{flex:1 1 100%}
 .psp .h2{font-size:31px}
 }
+.psp .ks{left:calc((64 - 20 - 424) * var(--u));top:52px}
+@media (max-width:1179px){
+.psp.psp .ks{left:-42px !important;top:36px}
+}
+.psp .sl{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;max-width:760px;margin-top:12px}
+.psp .sl a{display:inline-flex;align-items:center;min-height:48px}
+@media (max-width:1179px){
+.psp .sl{grid-template-columns:1fr}
+}
+.psp .srcs .fr{padding:56px calc(64 * var(--u)) 64px calc(424 * var(--u))}
+.psp .srcs p{max-width:660px;margin-top:10px}
+.psp .means .bd p{margin-bottom:0}
+@media (max-width:1179px){
+.psp .srcs .fr{padding:44px 20px}
+.psp .means .fr{padding-bottom:120px}
+}
+.psp .endl .fr{padding-left:calc(136 * var(--u))}
+.psp .endl .srch{margin-top:18px;max-width:640px}
+@media (max-width:1179px){
+.psp .endl .fr{padding-left:54px}
+}

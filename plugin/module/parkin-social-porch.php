@@ -4,7 +4,7 @@
  * Neun dynamische Blöcke parkinsocial/porch-*, die zusammen die Startseite ergeben. Der Handlauf verbindet
  * die Abschnitte, deshalb gilt die Reihenfolge aus dem Muster parkinsocial/porch-startseite.
  * Bühnenbilder und Text liegen in porch/teile/, Zahlen und Listen kommen bei jedem Aufruf aus der Datenbank.
- * Version: 0.1.1
+ * Version: 0.2.0
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -75,6 +75,9 @@ function psp_kurztitel( $schluessel ) {
 	$t = array(
 		'NCT07174310' => "Prasinezumab in early-stage Parkinson's (PARAISO)",
 		'NCT06944522' => 'Bemdaneprocel (exPDite-2)',
+		'NCT07804615' => 'Vista PD: VIM0423 for tremor',
+		'NCT07514858' => 'DARE2: Lu AF28996 for motor fluctuations',
+		'NCT05266417' => 'NOSE-PD: intranasal insulin and glutathione',
 		'NCT06680830' => "NEU-411 in early Parkinson's (NEULARK)",
 		'CtVaAzKh6-o' => "Alzheimer's. Parkinson's. Dementia. What the GLP-1 research actually shows",
 		'q7HRFhNdrgU' => 'Is Voice AI Really Detecting Parkinson Disease? The Age Bias Problem',
@@ -95,6 +98,9 @@ function psp_datum( $iso ) {
 
 /* ------------------------------------------------------------ Bausteine */
 
+/** Bezahlte Beiträge werden benannt. */
+function psp_sponsor( $yt ) { return 'Hng99DwdGnI' === $yt ? 'Webinar sponsored by Medtronic.' : ''; }
+
 function psp_videos() {
 	// Zuerst die ausgesuchten, dann mit den neuesten auffüllen.
 	$ids = array();
@@ -104,24 +110,23 @@ function psp_videos() {
 	if ( count( $ids ) < 3 ) {
 		$ids = array_merge( $ids, get_posts( array( 'post_type' => 'ps_video', 'post_status' => 'publish', 'numberposts' => 3, 'fields' => 'ids', 'post__not_in' => $ids ) ) );
 	}
-	$sponsor = array( 'Hng99DwdGnI' => 'Webinar sponsored by Medtronic.' );
 	$h       = '<ul>';
 	foreach ( array_slice( $ids, 0, 3 ) as $id ) {
 		$yt  = (string) get_post_meta( $id, 'ps_youtube_id', true );
 		$min = (int) round( (int) get_post_meta( $id, 'ps_duration', true ) / 60 );
 		$h  .= '<li class="vr"><p class="src">' . esc_html( get_post_meta( $id, 'ps_evidence_label', true ) ?: 'Unclear' ) . '</p><div><p class="vt"><a href="' . esc_url( get_permalink( $id ) ) . '">' . esc_html( psp_titel( $id, $yt ) ) . '</a></p><p>'
-			. esc_html( get_post_meta( $id, 'ps_channel', true ) . ( isset( $sponsor[ $yt ] ) ? '. ' . $sponsor[ $yt ] : '' ) ) . '</p></div><p class="dur">' . ( $min ? $min . ' min' : '' ) . '</p></li>';
+			. esc_html( get_post_meta( $id, 'ps_channel', true ) . ( psp_sponsor( $yt ) ? '. ' . psp_sponsor( $yt ) : '' ) ) . '</p></div><p class="dur">' . ( $min ? $min . ' min' : '' ) . '</p></li>';
 	}
 	return $h . '</ul>';
 }
 
-function psp_studien( $ids ) {
+function psp_studien( $ids, $anzahl = 3, $klasse = '' ) {
 	$wahl = array();
 	foreach ( $ids as $id ) { $wahl[ (string) get_post_meta( $id, 'ps_reg_id', true ) ] = $id; }
 	// Ausgesuchte nur zeigen, solange sie wirklich rekrutieren. Sonst rücken andere nach.
-	$fest = array_intersect_key( $wahl, array_flip( array( 'NCT07174310', 'NCT06944522', 'NCT06680830' ) ) );
-	$h    = '<ul>';
-	foreach ( array_slice( $fest + $wahl, 0, 3, true ) as $nr => $id ) {
+	$fest = array_intersect_key( $wahl, array_flip( array( 'NCT07174310', 'NCT06944522', 'NCT06680830', 'NCT07804615', 'NCT07514858', 'NCT05266417' ) ) );
+	$h    = $klasse ? '<ul class="' . esc_attr( $klasse ) . '">' : '<ul>';
+	foreach ( array_slice( $fest + $wahl, 0, $anzahl, true ) as $nr => $id ) {
 		$n     = (int) get_post_meta( $id, 'ps_enrollment', true );
 		$zeile = implode( ', ', array_filter( array( (string) get_post_meta( $id, 'ps_phase', true ), $n ? number_format( $n ) . ' planned participants' : '' ) ) );
 		$h    .= '<li class="trow"><p class="vt"><a href="' . esc_url( get_post_meta( $id, 'ps_url', true ) ) . '">' . esc_html( psp_titel( $id, $nr ) ) . '</a></p>' . ( $zeile ? '<p>' . esc_html( $zeile ) . '</p>' : '' ) . '<p class="sm">Register number ' . esc_html( $nr ) . '</p></li>';
