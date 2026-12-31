@@ -21,6 +21,15 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Prüfen ohne WordPress: `php tests/porch-vorschau.php > seite.html` (mit `gast` als Besucher, mit `schief` bei ungleichen Zahlen).
 - Schriften: Aleo und Atkinson Hyperlegible Next, SIL Open Font License, lokal eingebunden.
 
+## CalmPark (Atemübungen, Redesign, Stand 31.12.2026, noch nicht für Besucher sichtbar)
+- `plugin/module/parkin-social-calmpark.php` und Ordner `calmpark/`: Block `parkinsocial/calmpark`, eigene Vorlage für die Seite und ein Fenster über der aktuellen Seite.
+- Das Fenster greift bei jedem normalen Link auf `/breathing-exercises/`. Es lädt erst beim Öffnen nach; ohne JavaScript oder bei einem Ladefehler führt der Link zur Seite. Links mit Sprungziel (`#research`) führen immer zur Seite.
+- Schalter: Option `ps_calmpark_modus` = `vorschau` (Standard), `live` oder `aus`. In der Vorschau sehen Angemeldete mit Bearbeitungsrecht nach `/?calmpark=1` die neue Fassung, `/?calmpark=0` schaltet zurück.
+- `calmpark/seite.html` ist der Inhalt der Seite, `calmpark/fenster.html` der des Fensters. Texte in beiden gleich halten.
+- Gespeichert und gesendet wird nichts. Rhythmen und Dauer stammen aus dem Plugin `calmpark-breathing` 1.1.0.
+- Schriften kommen aus `porch/fonts/`.
+- Prüfen ohne WordPress: `node tests/calmpark-fenster.mjs [Ordner für Aufnahmen]` (braucht Playwright).
+
 ## Regeln
 - Deutsch in Kommentaren und Commit-Nachrichten, Englisch (en_US) auf der Seite.
 - Keine Geheimnisse ins Repo.
