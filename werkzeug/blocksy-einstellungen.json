@@ -1,0 +1,304 @@
+{
+    "hinweis": "Theme-Mods von blocksy-child. „jetzt“ ist eingespielt und ändert nichts Sichtbares. „grundschrift“ erst mit Knuts Ja, dazu Option ps_designset_grundschrift = an.",
+    "jetzt": {
+        "colorPalette": {
+            "color1": {
+                "color": "#00596A",
+                "title": "Link",
+                "variable": "theme-palette-color-1"
+            },
+            "color2": {
+                "color": "#006878",
+                "title": "Handlauf",
+                "variable": "theme-palette-color-2"
+            },
+            "color3": {
+                "color": "#20242A",
+                "title": "Tinte (Text)",
+                "variable": "theme-palette-color-3"
+            },
+            "color4": {
+                "color": "#2B3240",
+                "title": "Schiefer (Überschrift, Knopf)",
+                "variable": "theme-palette-color-4"
+            },
+            "color5": {
+                "color": "#8E8E8A",
+                "title": "Linie",
+                "variable": "theme-palette-color-5"
+            },
+            "color6": {
+                "color": "#DDECF2",
+                "title": "Himmel",
+                "variable": "theme-palette-color-6"
+            },
+            "color7": {
+                "color": "#EEF5F7",
+                "title": "Nebel",
+                "variable": "theme-palette-color-7"
+            },
+            "color8": {
+                "color": "#FFFFFF",
+                "title": "Weiß",
+                "variable": "theme-palette-color-8"
+            },
+            "color9": {
+                "color": "#FFE8AE",
+                "title": "Laterne",
+                "variable": "theme-palette-color-9"
+            },
+            "color10": {
+                "color": "#7A4A2E",
+                "title": "Pfosten",
+                "variable": "theme-palette-color-10"
+            },
+            "color11": {
+                "color": "#6A33B0",
+                "title": "Fokus",
+                "variable": "theme-palette-color-11"
+            },
+            "color12": {
+                "color": "#F4CB72",
+                "title": "Bernstein",
+                "variable": "theme-palette-color-12"
+            }
+        },
+        "fontColor": {
+            "default": {
+                "color": "var(--theme-palette-color-3)"
+            }
+        },
+        "linkColor": {
+            "default": {
+                "color": "var(--theme-palette-color-1)"
+            },
+            "hover": {
+                "color": "var(--theme-palette-color-4)"
+            }
+        },
+        "headingColor": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            }
+        },
+        "heading_1_color": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            }
+        },
+        "heading_2_color": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            }
+        },
+        "heading_3_color": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            }
+        },
+        "border_color": {
+            "default": {
+                "color": "var(--theme-palette-color-5)"
+            }
+        },
+        "buttonTextColor": {
+            "default": {
+                "color": "var(--theme-palette-color-8)"
+            },
+            "hover": {
+                "color": "var(--theme-palette-color-8)"
+            }
+        },
+        "buttonColor": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            },
+            "hover": {
+                "color": "var(--theme-palette-color-1)"
+            }
+        },
+        "buttonMinHeight": 56,
+        "buttonRadius": {
+            "state": 1,
+            "values": [
+                {
+                    "value": 10,
+                    "unit": "px"
+                },
+                {
+                    "value": 10,
+                    "unit": "px"
+                },
+                {
+                    "value": 10,
+                    "unit": "px"
+                },
+                {
+                    "value": 10,
+                    "unit": "px"
+                }
+            ],
+            "custom": ""
+        },
+        "buttonPadding": {
+            "state": 1,
+            "values": [
+                {
+                    "value": 5,
+                    "unit": "px"
+                },
+                {
+                    "value": 28,
+                    "unit": "px"
+                },
+                {
+                    "value": 5,
+                    "unit": "px"
+                },
+                {
+                    "value": 28,
+                    "unit": "px"
+                }
+            ],
+            "custom": ""
+        },
+        "buttons": {
+            "family": "Default",
+            "variation": "n7",
+            "size": "19px",
+            "line-height": "CT_CSS_SKIP_RULE",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h1Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": {
+                "desktop": "65px",
+                "tablet": "41px",
+                "mobile": "41px"
+            },
+            "line-height": "1.05",
+            "letter-spacing": "-0.015em",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h2Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": {
+                "desktop": "38px",
+                "tablet": "31px",
+                "mobile": "31px"
+            },
+            "line-height": "1.12",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h3Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": {
+                "desktop": "25px",
+                "tablet": "23px",
+                "mobile": "23px"
+            },
+            "line-height": "1.25",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h4Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": "21px",
+            "line-height": "1.3",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h5Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": "19px",
+            "line-height": "1.35",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "h6Typography": {
+            "family": "ps-aleo",
+            "variation": "n8",
+            "size": "19px",
+            "line-height": "1.35",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "formInputHeight": 56,
+        "formFieldBorderRadius": 10,
+        "formBorderSize": 2,
+        "formBorderColor": {
+            "default": {
+                "color": "rgba(255, 226, 201, 0)"
+            },
+            "focus": {
+                "color": "var(--theme-palette-color-11)"
+            }
+        },
+        "formBackgroundColor": {
+            "default": {
+                "color": "var(--theme-palette-color-8)"
+            },
+            "focus": {
+                "color": "var(--theme-palette-color-8)"
+            }
+        },
+        "formTextColor": {
+            "default": {
+                "color": "#475671"
+            },
+            "focus": {
+                "color": "#475671"
+            }
+        }
+    },
+    "grundschrift": {
+        "rootTypography": {
+            "family": "ps-atkinson",
+            "variation": "n4",
+            "size": "19px",
+            "line-height": "1.55",
+            "letter-spacing": "0em",
+            "text-transform": "none",
+            "text-decoration": "none"
+        },
+        "buttons": {
+            "family": "Default",
+            "variation": "n7",
+            "size": "19px",
+            "line-height": "1.2",
+            "letter-spacing": "CT_CSS_SKIP_RULE",
+            "text-transform": "CT_CSS_SKIP_RULE",
+            "text-decoration": "CT_CSS_SKIP_RULE"
+        },
+        "formBorderColor": {
+            "default": {
+                "color": "var(--theme-palette-color-4)"
+            },
+            "focus": {
+                "color": "var(--theme-palette-color-11)"
+            }
+        },
+        "formTextColor": {
+            "default": {
+                "color": "var(--theme-palette-color-3)"
+            },
+            "focus": {
+                "color": "var(--theme-palette-color-3)"
+            }
+        }
+    }
+}

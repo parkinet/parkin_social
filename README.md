@@ -31,6 +31,12 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Schriften kommen aus `porch/fonts/`.
 - Prüfen ohne WordPress: `node tests/calmpark-fenster.mjs [Ordner für Aufnahmen]` (braucht Playwright).
 
+## DesignSet „Hauseingang“ (Farben, Schriften, Knöpfe in Blocksy, seit 31.12.2026)
+- Beschreibung des ganzen Designs: https://claude.ai/artifact/UouszndLL6FLwaYgunbbkf
+- `plugin/module/parkin-social-designset.php` macht Aleo und Atkinson Hyperlegible Next im Customizer und im Block-Editor wählbar, vom eigenen Server.
+- `werkzeug/blocksy-einstellungen.json` enthält die Blocksy-Einstellungen. „jetzt“ ist eingespielt. „grundschrift“ ändert Kleinigkeiten auf der Seite (Beschriftungen von Feldern, Bildunterschriften) und braucht Knuts Ja.
+- Zurück: Option `ps_sicherung_blocksy_20261231` in `theme_mods_blocksy-child` schreiben, `do_action('blocksy:dynamic-css:refresh-caches')`, WP Super Cache leeren.
+
 ## Regeln
 - Deutsch in Kommentaren und Commit-Nachrichten, Englisch (en_US) auf der Seite.
 - Keine Geheimnisse ins Repo.
