@@ -34,7 +34,8 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 ## DesignSet „Hauseingang“ (Farben, Schriften, Knöpfe in Blocksy, seit 31.12.2026)
 - Beschreibung des ganzen Designs: https://claude.ai/artifact/UouszndLL6FLwaYgunbbkf
 - `plugin/module/parkin-social-designset.php` macht Aleo und Atkinson Hyperlegible Next im Customizer und im Block-Editor wählbar, vom eigenen Server.
-- `werkzeug/blocksy-einstellungen.json` enthält die Blocksy-Einstellungen. „jetzt“ ist eingespielt. „grundschrift“ ändert Kleinigkeiten auf der Seite (Beschriftungen von Feldern, Bildunterschriften) und braucht Knuts Ja.
+- `werkzeug/blocksy-einstellungen.json` enthält die Blocksy-Einstellungen. Beide Gruppen sind eingespielt, „grundschrift“ nach Knuts Ja am 31.12.2026 (Option `ps_designset_grundschrift` = `an`).
+- Nur die Grundschrift zurück: Option `ps_sicherung_blocksy_20261231_grundschrift` in `theme_mods_blocksy-child` schreiben, `ps_designset_grundschrift` löschen, danach CSS und Cache wie unten erneuern.
 - Zurück: Option `ps_sicherung_blocksy_20261231` in `theme_mods_blocksy-child` schreiben, `do_action('blocksy:dynamic-css:refresh-caches')` in einem eigenen Aufruf, WP Super Cache leeren.
 
 ## Logo „Das p am Handlauf“ (seit 31.12.2026 live für alle Besucher)
