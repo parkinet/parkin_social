@@ -1,0 +1,274 @@
+@@protein-and-levodopa
+title: Protein and levodopa: a question of timing
+teaser: Do not skip protein. For some people, timing makes a difference.
+alt: A plate with vegetables, grains, and protein next to a clock and a pill box.
+sheet: Meal and medicine log | see your own pattern in one week
+S: Protein and levodopa use the same doorway into the body. For some people, a protein-rich meal makes a dose work later or less well. You still need protein. What may change is when you eat it, and that is a talk to have with your doctor.
+K: Not everyone notices this effect. A log shows if you do.
+K: Never cut out protein. Your muscles need it.
+K: Do not change your medicine times on your own.
+## One doorway, two travelers
+When you digest protein, it breaks down into amino acids. Some of them use the same transport path as levodopa, first in the gut and again on the way into the brain. When many arrive together, levodopa may have to wait.
+[[pics: traffic|**Crowded doorway.** Yellow stands for amino acids from food. Petrol blue stands for levodopa. This is a sketch, not a measurement.]]
+Later is not the same as less. A dose can start late and still work. For some people it also works less strongly.
+## Who should care about it
+The effect matters most for people whose medicine clearly wears off between doses. If your days run evenly, you may not need to change anything.
+A [2010 review](@cereda) looked at people with such ups and downs. Moving most protein to the evening helped many of them. A [2021 review](@boel) came to a similar view, and it noted that these diets need support from professionals. Weight loss and too little protein are real risks.
+## Find your own pattern
+[[pics: log|**Write it down** for a week: when you take your medicine, what you eat, and how you move. ;; talk|**Bring it along.** Your doctor and a dietitian can read the pattern with you.]]
+Good questions to ask:
+- Should I take my levodopa on an empty stomach, or with a small snack?
+- How far apart should my dose and my meal be?
+- Would it make sense to eat more of my protein later in the day?
+- How much protein do I need for my weight?
+The [Parkinson's Foundation](@pfdiet) notes that levodopa works best on an empty stomach, but that some people get nausea that way. That is why the answer is personal. It can also differ for long-acting capsules and pumps.
+## A new point for 2026: vitamin B6
+In March 2026, the [FDA required a new warning](@fdab6) for all medicines with carbidopa and levodopa. They can lead to low vitamin B6. In rare cases this has caused seizures. The FDA says your vitamin B6 should be checked before treatment and from time to time after that.
+Ask at your next visit if yours has been checked. Do not start B6 pills on your own. Do not stop your medicine.
+[[call|Call your doctor|Call if you are losing weight without trying, if doses often fail to work, or if you have new numbness, tingling, or confusion. Call 911 for a seizure.]]
+@@eating-well-with-parkinsons
+title: Eating well: there is no Parkinson's diet
+teaser: Good food you enjoy, enough to drink, and tools for easier meals.
+alt: Two people sit at a table with a large bowl of fruit and vegetables and glasses of water.
+sheet: Weekly meal planner | with a grocery list
+S: No diet has been shown to treat Parkinson's. A varied diet with vegetables, fruit, whole grains, beans, fish, and healthy oils is a solid choice for most people. Just as important: eat enough, and make meals easy to manage.
+K: A Mediterranean style of eating is a sensible model.
+K: Watch your weight. Losing weight without trying is a warning sign.
+K: Check supplements with your doctor or pharmacist first.
+## What we know, and what we do not
+Many websites promise a diet that stops Parkinson's. The research does not support that. A [2024 review](@tosef) found only a few studies that tested diets in people who already have Parkinson's.
+What we can say is simpler. The [Parkinson's Foundation](@pfdiet) points to the Mediterranean and MIND styles of eating. They are good for the heart and bring plenty of fiber.
+## An easy plate
+[[pics: platepic|**Half the plate** vegetables and fruit. A quarter whole grains. A quarter protein. ;; fishveg|**Think in swaps.** Olive oil for butter, fish or beans for some of the meat, nuts for chips.]]
+This is a picture to guide you, not a rule. If you are underweight, you may need more fat and larger portions of energy-rich foods. Ask for a referral to a registered dietitian.
+## Small appetite, slow meals
+Parkinson's can dull your sense of smell, and with it your appetite. Eating may also take a long time. These ideas help:
+- Eat smaller meals more often.
+- Add calories where they are easy: nut butter, avocado, olive oil, yogurt.
+- Use herbs, lemon, and spices for flavor.
+- Cook extra on good days and freeze it.
+- Keep a glass of water where you can see it.
+## Tools that make eating easier
+[[pics: adaptive|**A non-slip mat, a plate guard, and a thick handle** keep food on the plate and the spoon in your hand. ;; friends|**Company** makes meals longer and better. Leave time.]]
+The Foundation's page on [meals and dining out](@pfeat) lists more tools. Foam tubing from the hardware store turns any fork into an easy-grip fork. In a restaurant, ask for food to be cut in the kitchen.
+## Supplements
+Natural does not mean safe with your medicine. Some supplements get in the way of levodopa. Bring the bottles to your pharmacist. This includes vitamin B6, protein powders, and iron.
+[[call|Talk to your doctor|Make an appointment if you lose weight without trying, cough at meals, or are too tired to eat. Sudden trouble swallowing or breathing is an emergency. Call 911.]]
+@@swallowing-safely
+title: Swallowing safely at the table
+teaser: Coughing at meals is a signal. A speech therapist can help.
+alt: A person sits upright at a table and lifts a small glass.
+sheet: Mealtime checklist | plus warning signs to watch for
+S: Swallowing can change slowly, and many people do not notice it at first. Coughing at meals, a wet voice, or meals that take very long are signs to act on. A speech-language pathologist can test your swallowing and train it.
+K: Sit upright, take small bites, and leave distractions aside.
+K: Food can go down the wrong way without a cough.
+K: Do not thicken drinks or change your diet without a test.
+## Why it matters
+Parkinson's slows the muscles of the mouth and throat too. Food or liquid can slip into the airway. Doctors call this aspiration. It can lead to pneumonia, which is one of the most serious risks in Parkinson's, as the [Parkinson's Foundation](@pfsw) explains.
+The good news is that this can be checked and treated.
+## Signs worth reporting
+- You cough or clear your throat while you eat or drink.
+- Your voice sounds wet or gurgly after a sip.
+- Food sticks in your throat or stays in your cheeks.
+- Pills are hard to swallow.
+- You lose weight, or you avoid drinking.
+- You drool more than before.
+## What helps at the table
+[[pics: upright|**Sit upright** in a chair, close to the table. Stay up for a while after the meal. ;; sip|**Small bites, small sips.** Swallow once more before the next one. ;; quiet|**One thing at a time.** TV off. Talk between bites, not during.]]
+Eat when your medicine is working well. Your muscles are more ready then.
+## What a specialist can do
+Ask your doctor for a referral to a speech-language pathologist, often called an SLP. The SLP may order an X-ray video or a small camera test. An international group of [experts](@schin) recommends tailored treatment based on such an exam.
+One approach is breathing out hard against a small device. It trains the muscles for coughing and swallowing. [Two](@troche) [trials](@claus) found that it can improve swallowing safety. It needs instruction, so do not buy a device and guess.
+Thicker drinks help some people. Others drink less because of them and get dehydrated. That is why the test comes first.
+[[call|Emergency signs|Call 911 if someone cannot breathe, speak, or cough while eating. Call a doctor the same day for fever, a new cough with mucus, or shortness of breath after choking. If pills no longer go down, call your doctor before you crush or skip any. Some pills must never be crushed.]]
+@@drooling-what-helps
+title: Drooling: common, awkward, treatable
+teaser: The cause is slow swallowing, not too much saliva.
+alt: A person sits on a porch bench and holds a cloth, with a mug beside them.
+sheet: Drooling day log | find your hard hours
+S: Drooling in Parkinson's usually happens because you swallow less often, not because you make too much saliva. Reminders to swallow, posture, and sugar-free gum can help. If they do not, there are medical treatments.
+K: You are not alone. Many people never mention it.
+K: Drooling can be a sign of swallowing trouble. Get that checked.
+K: Botulinum toxin injections are the best studied treatment.
+## What is going on
+Healthy people swallow saliva without thinking. Parkinson's makes automatic movements rarer, and this is one of them. Saliva collects, and when the head tips forward it runs out. The [Parkinson's Foundation](@pfdr) describes it this way too.
+It tends to be worse at night, when you focus on something, and when your medicine wears off.
+## Try this first
+[[pics: sip|**Swallow on cue.** Swallow before you speak and before you stand up. ;; upright|**Chin level.** Raise your screen or your book so your head does not hang. ;; wrist|**A sweatband** on your wrist wipes your mouth without drawing attention.]]
+- Chew sugar-free gum or suck on sugar-free candy, but only if you swallow safely.
+- Set a quiet reminder on your phone or watch.
+- Sip water often.
+- At night, sleep on your side or with your head raised. Put a towel over the pillow.
+## Treatments to ask about
+A [2023 review](@santos) found that injections of botulinum toxin into the salivary glands seem to work. The authors also say that the certainty of the evidence is very low. The effect wears off, so the shots are repeated.
+Other medicines dry the mouth. Some of them can cause confusion, constipation, or trouble urinating, above all in older people. Ask your doctor to weigh this with you.
+Training the breathing muscles is being studied as well. One [small study](@cocks) without a comparison group had encouraging results. That is not proof yet.
+## For family and friends
+Offer a tissue quietly, or agree on a small signal. It is a symptom, like a tremor. Nobody drools on purpose.
+[[call|Get your swallowing checked|Ask for a speech-language pathologist if you also cough at meals, have a wet voice, or lose weight. Sudden drooling with a drooping face or slurred speech can be a stroke. Call 911.]]
+@@sleep-better
+title: Sleep better
+teaser: Common sleep problems with Parkinson's, and what helps.
+alt: A person sleeps in a dark blue bedroom with the moon in the window.
+sheet: Two-week sleep diary | the best thing to bring to your doctor
+S: Most people with Parkinson's have trouble sleeping at some point. Often there is more than one reason. Find the reason first, because each one has its own fix. A sleep diary is the quickest way to start.
+K: Regular times, daylight, and exercise are the basics.
+K: Stiffness, bathroom trips, and vivid dreams can be treated.
+K: Avoid over-the-counter sleep aids until you have asked.
+## What keeps you awake?
+More than three out of four people with Parkinson's report sleep problems, says the [Parkinson's Foundation](@pfsl). These are common causes:
+- **Your medicine wears off.** You wake up stiff and cannot turn over.
+- **You need the bathroom.** See our article on [nighttime bathroom trips](/bladder-day-and-night/).
+- **Your legs will not rest.**
+- **You act out dreams.** See [Acting out your dreams](/acting-out-your-dreams/).
+- **You worry, or feel low.**
+- **You stop breathing for moments.** This is sleep apnea. It affects up to 40 percent of people with Parkinson's. Loud snoring is a clue.
+## Build a steady night
+[[pics: morning|**Morning light.** Go outside early. Move your body during the day. ;; darkbed|**Cool, dark, quiet.** Use the bed for sleep, not for TV. ;; diary|**Keep a diary** for two weeks.]]
+- Go to bed and get up at the same time each day.
+- Keep naps short, and not late in the afternoon.
+- Skip caffeine later in the day. Alcohol breaks up your sleep.
+- Eat your last big meal well before bedtime.
+- Drink most of your fluids earlier in the day.
+Exercise helps too. In a [small trial](@amara), people with Parkinson's who trained three times a week for 16 weeks slept better, measured in a sleep lab.
+## When habits are not enough
+There is a talk therapy made for sleep problems. It is called CBT-I and it changes the habits and worries that keep you awake. It works well in people without Parkinson's. In Parkinson's, the [studies so far are small](@latel), but promising.
+If you wake up stiff, ask your doctor about your nighttime medicine. Bring your diary. Be careful with sleep aids from the drugstore. Many contain drugs that can cause confusion or falls.
+[[call|Tell your doctor soon|Call if someone sees you stop breathing in your sleep, if you hurt yourself or your partner in a dream, or if you fall asleep without warning during the day. Do not drive until that is sorted out.]]
+@@acting-out-your-dreams
+title: Acting out your dreams
+teaser: Make the bedroom safe tonight. Then see your doctor.
+alt: A person sleeps in a low bed at night with a thick mat on the floor beside it.
+sheet: Safe bedroom checklist | go through it tonight
+S: Some people with Parkinson's shout, punch, or kick while they dream. It is called REM sleep behavior disorder. It is not anger and it is not your fault. The first step is a safe bedroom.
+K: Your body moves because the normal sleep brake is off.
+K: Clear the area around the bed and pad hard edges.
+K: Tell your doctor, also if nobody has been hurt.
+## What is happening
+In dream sleep, the body is normally switched off below the neck. In REM sleep behavior disorder, this brake does not hold. So people move with their dream. Often the dream is about being chased or attacked. Many remember nothing, and their partner is the one who tells them.
+It can begin years before Parkinson's is diagnosed. In the lab, doctors can confirm it with a sleep study.
+## Make the bedroom safe
+The [American Academy of Sleep Medicine](@aasm) puts safety first. Its guideline gives this advice.
+[[pics: clearstand|**Clear the nightstand.** No glass, no lamps, nothing sharp. Move furniture away or pad it. ;; mat|**A soft mat** beside the bed breaks a fall. ;; pillowwall|**A pillow wall** between you, or separate beds if it is severe.]]
+- Remove weapons from the bedroom. This includes guns. Lock them up elsewhere.
+- Pad the headboard.
+- Set the bed as low as you can while still getting up safely.
+- Protect windows that are close to the bed.
+A floor mat can also trip you on the way to the bathroom. Choose one with a flat edge, or put it away in the morning.
+## If your partner is dreaming
+Do not grab them. Speak calmly from a distance and say their name. When they wake up, tell them where they are. Most people are clear within moments.
+## What doctors can do
+Doctors look for triggers first. Some antidepressants and untreated sleep apnea can make it worse. Do not stop any medicine on your own.
+There are medicines that calm the nights. The guideline gives them only a conditional recommendation. That means the choice depends on your situation, your age, and your risk of falls.
+[[call|See a doctor soon|Make an appointment if there have been injuries or near misses, if it happens every week, or if you leave the bed while asleep. Bring your partner along, or a short video.]]
+@@tired-all-day
+title: Tired all day: sleepy or worn out?
+teaser: Fatigue and sleepiness are different, and so are the fixes.
+alt: A person rests in a porch chair while the sun moves across the sky.
+sheet: Energy planner | plan your day around your best hours
+S: There are two kinds of tired. Sleepy means you could nod off. Fatigue means you feel drained, even after rest. Find out which one you have, because the next step is different.
+K: About half of people with Parkinson's say fatigue is a major problem.
+K: Gentle exercise often gives energy back.
+K: If you fall asleep without warning, do not drive.
+## Which one is it?
+**Sleepy.** You doze off at the TV, at the table, or at a red light. Causes include poor nights, sleep apnea, and some Parkinson's medicines.
+**Fatigue.** You are awake, but the tank is empty. A shower feels like a workout. The [Parkinson's Foundation](@pffat) reports that about half of people with Parkinson's call fatigue a major problem.
+Many people have both. Low mood can feel the same way.
+## If you are sleepy
+Tell your doctor. Some Parkinson's medicines, above all dopamine agonists, can cause [sudden sleep attacks](@pfsl). A change in treatment can help. Never stop these medicines suddenly on your own.
+## If you are worn out
+No medicine has been proven to treat fatigue in Parkinson's. These habits help many people.
+[[pics: plan|**Plan your energy.** Put the important things into your best hours. ;; naps|**Nap short.** The Foundation suggests 10 to 30 minutes after lunch, not after 3 p.m. ;; walk|**Move a little.** Starting is hard. Many people feel better afterward.]]
+- Sit down for tasks you usually do standing.
+- Do one thing, then rest. Do not wait until you are empty.
+- Drop or hand over one task this week.
+- Say it out loud: "I am out of energy. It is not about you."
+## Look for other causes
+Fatigue is not always Parkinson's. Ask for a check of your blood count, thyroid, vitamin levels, and blood pressure. Ask about depression and sleep apnea too. Many of these can be treated.
+[[call|Important for drivers|If you fall asleep suddenly or without warning, stop driving and call your doctor. Call 911 for tiredness that comes with chest pain, trouble breathing, or sudden weakness on one side.]]
+@@dizzy-when-you-stand
+title: Dizzy when you stand up
+teaser: Low blood pressure on standing is common. Go slow and measure.
+alt: A person stands beside a chair and holds a rail, with a blood pressure cuff on a table.
+sheet: Blood pressure log | lying down and standing up
+S: If you feel lightheaded when you stand up, your blood pressure may be dropping. Doctors call it orthostatic hypotension. Sit down, wait, and stand up in stages. Then measure it and tell your doctor.
+K: Measure lying down first, then standing.
+K: A drop of 20 points in the top number is a sign.
+K: Water, slow moves, and leg exercises come before pills.
+## What it feels like
+You may feel dizzy, weak, or foggy. Your vision may blur. Some people get an ache across the neck and shoulders. Others feel nothing and just fall. The [CDC](@cdcph) lists Parkinson's among the causes. Some medicines and too little fluid add to it.
+It is often worse in the morning, after a big meal, in the heat, and after alcohol.
+## Measure it at home
+[[pics: cuffpic|**Lie down** for about five minutes. Measure and write it down. ;; standpause|**Stand up** and hold on. Measure after one minute and again after three.]]
+A drop of 20 points or more in the top number, or 10 in the bottom number, points to [orthostatic hypotension](@pfver). Have someone with you. Stop and sit if you feel faint. Take the numbers to your doctor.
+## What you can do
+- **Go in stages.** Lie, sit, wait, stand, wait, walk.
+- **Wake up your legs.** Pump your feet and clench your fists before you stand.
+- **Tense your muscles** when you feel it coming on. Cross your legs and squeeze, or make fists. A [2022 review](@wiel) describes these moves as part of the first treatment.
+- **Drink enough,** unless your doctor limits your fluids.
+- **Eat smaller meals.** Go easy on alcohol.
+- **Sit down** to shower, dress, and cook.
+[[pics: water|**Water** helps to keep your blood pressure up. ;; bedsit|**Sit on the edge** of the bed before you stand.]]
+Compression stockings or a belly band, extra salt, and raising the head of the bed can help some people. They are not right for everyone, above all with heart or kidney disease. Ask first.
+## Go over your medicines
+Blood pressure pills, water pills, some antidepressants, prostate medicines, and Parkinson's medicines can all lower blood pressure. [Doctors usually check these first](@fanc). Do not stop any of them yourself. If changes are not enough, there are medicines that raise blood pressure.
+[[call|When to get help|Call 911 if you pass out and do not wake up quickly, hit your head, or have chest pain. Call your doctor soon if you have fainted, have fallen, or feel dizzy on most days.]]
+@@bladder-day-and-night
+title: Bladder trouble, day and night
+teaser: Bladder training can work as well as pills, a U.S. trial found.
+alt: A person walks at night along a lit path toward a bathroom door.
+sheet: Three-day bladder diary | doctors ask for this one
+S: Needing to go often, suddenly, or at night is common with Parkinson's. Do not just live with it. Simple training can help as much as medicine. And a safe path to the bathroom prevents falls.
+K: In a small U.S. trial, training worked about as well as a common drug.
+K: Drink during the day, and less in the evening.
+K: Burning, fever, or sudden confusion can mean an infection.
+## Why the bladder acts up
+Parkinson's disturbs the signals between brain and bladder. The bladder squeezes too early, even when it is not full. Constipation adds pressure. The [Parkinson's Foundation](@pfbl) also names an enlarged prostate and weak pelvic muscles as causes. These need their own treatment.
+## Training first
+In a [U.S. trial published in 2025](@vau), 77 people with Parkinson's either learned behavioral training or took a bladder drug. The training worked about as well as the drug. Dry mouth and falls were less common with training.
+Three parts of such training:
+- **Squeeze and wait.** When the urge comes, stop. Squeeze your pelvic floor a few times. Breathe. Walk when the urge fades.
+- **Go by the clock.** Start with regular visits, for example every two hours. Then stretch the time bit by bit.
+- **Pelvic floor exercises.** A pelvic floor physical therapist can show you how to do them right.
+[[pics: clockwc|**Go by the clock,** not only by the urge. ;; water|**Drink by day.** The Foundation suggests less fluid after 6 p.m. ;; nightpath|**Light the way** with motion-sensor nightlights.]]
+## Make nights safer
+- Clear the path. No rugs, no cords.
+- Sit on the edge of the bed before you stand up.
+- Keep a urinal or commode next to the bed if the way is long.
+- Wear pants with an elastic waist.
+- Put your feet up in the afternoon. It can lower the amount of urine at night.
+Do not cut back on drinking all day. That leads to constipation, dizziness, and stronger urges.
+## About medicines
+Some bladder pills can cause confusion and falls in older people. Others are easier on the mind. Tell every doctor that you have Parkinson's and ask which kind it is.
+[[call|Call your doctor|Call the same day for burning, fever, blood in your urine, or sudden confusion. Go to the emergency room if you cannot urinate at all.]]
+@@living-with-pain
+title: Pain is part of it, and you can treat it
+teaser: Find out what kind of pain you have and when it comes.
+alt: A person stands with red marks on shoulder, back, and knee to show places of pain.
+sheet: Pain map and diary | mark it, time it, bring it
+S: Pain is a real symptom of Parkinson's, not a side issue. It has different causes, and each has its own treatment. The most helpful thing you can tell your doctor is where it hurts and when, compared with your medicine times.
+K: Pain that comes when medicine wears off can often be treated.
+K: Movement and physical therapy are good first steps.
+K: New or strong pain needs a check. Not all pain is Parkinson's.
+## Different kinds of pain
+The [Parkinson's Foundation](@pfpain) describes five types. In plain words:
+- **Muscles and joints.** Stiff shoulders, a sore back. Many people know this type.
+- **Cramps.** Toes curl or the foot turns in, often early in the morning. Doctors call it dystonia.
+- **Nerve pain.** Sharp, burning, or shooting down an arm or leg.
+- **Inner restlessness.** You cannot sit still.
+- **Central pain.** A burning or odd pain that fits no injury. The brain handles pain signals differently.
+A stiff, painful shoulder can even be one of the first signs of Parkinson's.
+## Map it
+[[pics: bodymap|**Mark the spot** on the pain map. ;; log|**Note the time** of pain and of each dose. ;; talk|**Show the pattern** to your doctor.]]
+If pain comes before the next dose and fades after it, it may be linked to your Parkinson's medicine. Your doctor may then adjust the treatment.
+## What can help
+There is [little strong research](@qur) on pain in Parkinson's. That is honest, and it is a reason to try step by step with your care team.
+- **Exercise.** Walking, stretching, tai chi, or water exercise. In a [2025 review](@santa) of small trials, water exercise eased pain more than exercise on land.
+- **Physical therapy** for posture, shoulders, and back.
+- **Heat** for stiff muscles. Keep it warm, not hot, and check your skin.
+- **Massage or acupuncture.** Some people find them helpful.
+- **Good sleep and support for your mood.** Both change how strong pain feels.
+[[pics: pool|**Warm water** carries your weight and makes it easier to move. ;; stretch|**Gentle stretching** every day loosens stiff muscles.]]
+## Be careful with pain pills
+Some pain medicines do not mix with certain Parkinson's drugs, called MAO-B inhibitors. Strong pain pills can also cause constipation and confusion. Ask your pharmacist to check all your medicines together, also the ones you buy without a prescription.
+[[call|Get help fast|Call 911 for chest pain, a sudden severe headache, or pain with sudden weakness. Go to the emergency room for back pain with new trouble holding urine or stool, or with numbness between the legs. See a doctor soon for pain after a fall or pain with fever.]]

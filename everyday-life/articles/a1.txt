@@ -1,0 +1,190 @@
+@@move-every-day
+title: Move every day
+teaser: Tai chi, walking, strength: small sessions count, and a weekly plan helps.
+alt: Three older adults walk briskly along a path with trees and sun.
+sheet: My movement week | one page, one week, four kinds of movement
+S: Regular exercise can ease movement symptoms and improve quality of life with Parkinson's. The best kind is the one you will keep doing. Aim for a mix of four: heart, strength, balance, and stretching.
+K: Most kinds of exercise help. No single type is clearly the best.
+K: Short sessions count. You can build up from ten minutes.
+K: See a physical therapist first if you fall, freeze, or feel unsure.
+## What the research shows
+A [Cochrane review from 2024](@ernst) pooled 154 trials with 7,837 people. Most had mild to moderate Parkinson's. Most types of exercise helped with movement symptoms and quality of life. The differences between types were small and uncertain.
+That is good news. You do not need the perfect program. You need one you like.
+Tai chi has its own strong trial. In a [study of 195 people](@li), those who did tai chi twice a week for 24 weeks had better balance than those who did strength training or stretching. They also fell less often than the stretching group.
+Does exercise slow the disease itself? That is still an open question. A large U.S. trial called [SPARX3](@sparx) is testing hard treadmill exercise in people with early Parkinson's.
+## Four kinds of movement
+The [Parkinson's Foundation](@pfex) recommends about 150 minutes of moderate to vigorous exercise a week. It suggests a mix of these four.
+[[pics: walk|**Heart.** Brisk walking, cycling, swimming, or dancing. Three days a week, at least 30 minutes. ;; sit3|**Strength.** Legs, arms, and core. Two or three days a week, with a rest day in between. ;; taichi|**Balance.** Tai chi, dance, boxing, or stepping in all directions. Two or three days a week. ;; stretch|**Stretching.** Slow stretches with deep breaths. Two or three days a week, daily is even better.]]
+These are goals, not a starting line. If you do little now, begin with ten minutes and add a few minutes each week.
+## How to make it stick
+- **Pick a time when your medicine is working well.** Movement is safer and easier during "on" time.
+- **Do it with someone.** A partner, a neighbor, or a class makes it harder to skip.
+- **Break up sitting.** The [Parkinson's Foundation](@pfmob) suggests getting up about every 30 minutes. March in place during commercials.
+- **Choose what you enjoy.** Gardening and dancing in the kitchen count.
+- **Write it down.** A check mark on paper is a small reward.
+[[call|Safety first|Talk with your doctor before you start something new, above all if you have heart problems, fall often, or get dizzy when you stand. Stop and get help for chest pain, fainting, or severe shortness of breath. Hold on to something stable for balance work.]]
+## Finding a class near you
+Ask for a physical therapist who knows Parkinson's. The Parkinson's Foundation Helpline can help you find therapists and classes. Call 1-800-4PD-INFO (1-800-473-4636).
+@@strong-legs-at-home
+title: Strong legs, steady days
+teaser: Four simple strength exercises to do at home with a sturdy chair.
+alt: Two people practice standing up from sturdy chairs on a porch.
+sheet: Four strength exercises | pictures, steps, and a two-week tracker
+S: Stronger legs make it easier to stand up, climb stairs, and catch yourself when you trip. You can start at home with a sturdy chair, a counter, and a wall.
+K: Strength training improves muscle strength in Parkinson's.
+K: Two or three days a week is the goal. Rest a day in between.
+K: Slow and controlled beats fast and many.
+## Why strength matters
+Parkinson's makes movements smaller and slower. Muscles that are used less get weaker. Then everyday things like getting out of a low chair take more effort.
+Training can turn this around. A [review of trials](@lima) found that strength training that gets harder step by step makes people with mild to moderate Parkinson's stronger. They also walked farther. It did not improve every daily task, so practice the real moves too, such as getting up from a chair.
+## Exercise 1: Chair rise
+This one trains the thighs and buttocks. The steps follow the [CDC chair rise exercise](@chair).
+[[pics: sit1|**Sit** toward the front of a sturdy chair. Feet flat, shoulder-width apart. ;; sit2|**Lean** forward until you feel your weight on the front of your feet. ;; sit3|**Stand** up slowly. Pause for one breath. Then sit down slowly, without dropping.]]
+The CDC suggests 10 to 15 repeats. Start with fewer if that is too hard. Use the armrests when you need them.
+## Exercise 2: Heel raises
+Stand at the kitchen counter with both hands on it. Rise up on your toes. Hold for a moment. Lower slowly.
+## Exercise 3: Wall push-up
+Stand an arm's length from a wall. Put your hands on it at shoulder height. Bend your elbows and bring your chest toward the wall. Push back. Keep your body in one straight line.
+[[pics: heelraise|**Heel raises** at the counter. Keep both hands on it. ;; wallpush|**Wall push-up.** The farther your feet are from the wall, the harder it gets.]]
+## Exercise 4: Seated twist
+Sit tall. Turn your chest slowly to one side and look over your shoulder. Come back to the middle. Change sides. This is a stretch for a stiff back, and a good way to finish.
+[[pics: twist|**Seated twist.** Move slowly and keep breathing.]]
+## How much is enough
+The [Parkinson's Foundation](@pfex) recommends strength training on two or three days a week, not back to back. Muscles should feel tired at the end of a set. They should not hurt.
+When an exercise gets easy, make it a little harder. Use your hands less, add a few repeats, or ask your therapist about bands and weights.
+[[call|Check with a professional first|Ask your doctor or physical therapist before you start if you have fallen in the last year, have osteoporosis, had recent surgery, or have heart disease. Stop if you feel chest pain, dizziness, or sharp pain. Do not exercise alone if you feel unsafe on your feet.]]
+@@better-balance-fewer-falls
+title: Better balance, fewer falls
+teaser: Exercise lowers the number of falls. A safer home helps too.
+alt: A person holds a porch rail and lifts one knee to practice balance.
+sheet: Home safety walk-through | a room-by-room checklist
+S: Falls are common with Parkinson's, but they are not something you just have to accept. Balance exercise lowers the number of falls. A few changes at home take away the most common traps.
+K: Exercise probably cuts the rate of falls by about a quarter.
+K: Turning and stepping backward are risky moments.
+K: Tell your doctor about every fall, even without an injury.
+## What works
+A [Cochrane review from 2022](@allen) looked at trials on fall prevention in Parkinson's. Exercise probably lowers the rate of falls by about 26 percent in people with mild to moderate Parkinson's. The number of people who fall at all drops by about 10 percent.
+The review shows what exercise can do on average. It cannot promise that you will not fall. If you already fall often, train with a physical therapist, not alone.
+## Three balance exercises at the counter
+Stand facing your kitchen counter. Keep both hands on it. Have a chair behind you.
+[[pics: shift|**Weight shift.** Stand with feet apart. Move your weight slowly to one side, then to the other. ;; sidestep|**Side steps.** Take big steps along the counter. Then come back. ;; heelraise|**Heel raises.** Up on your toes, hold for a moment, and lower slowly.]]
+Do them when your medicine is working well.
+## Turn like a clock, not like a top
+Many falls happen during turns. Do not twist on one foot. Walk around in a wide arc and lift your feet with each step. Lead with your foot, not with your upper body. These tips come from the [Parkinson's Foundation](@pfwalk).
+[[pics: arcfeet|**A wide turn.** Several small steps in a half circle.]]
+Two more habits help, according to the [Foundation's advice on falls](@pfbal):
+- **Do not step backward.** Step to the side, turn, and then walk forward.
+- **Stand beside the door you open.** This goes for the oven, the fridge, and the car. Keep one hand on something stable.
+## Make your home work for you
+- Take up throw rugs and clear cords and clutter.
+- Put nightlights on the way to the bathroom.
+- Add grab bars at the toilet and in the shower. Towel bars do not hold your weight.
+- Use chairs with armrests that do not roll or swivel.
+- Keep a phone within reach, or wear an alert device.
+Ask your doctor for a home safety visit by an [occupational therapist](@pfhome).
+[[call|When to call|Call 911 after a fall if you hit your head, cannot get up, or have severe pain. Call your doctor soon if you fall more often than before, feel faint when you stand, or start to avoid walking because you are afraid.]]
+## Ask for a check-up of your risk
+The [CDC](@cdcfall) suggests that you ask your doctor to go over your medicines, your eyes, and your bone health. Some medicines make people dizzy or sleepy. Never stop one on your own.
+@@freezing-getting-unstuck
+title: When your feet freeze
+teaser: Stop, sigh, shift, step: a simple way to get moving again.
+alt: A person takes a high step over purple lines on the floor toward a doorway.
+sheet: Stop, sigh, shift, step | cue cards for your wallet and your walls
+S: Freezing feels as if your feet are glued to the floor. It usually lasts only seconds. Do not fight it. Stop, take a breath, shift your weight, and take one big step.
+K: Doorways, turns, and rushing are common triggers.
+K: Cues such as a line or a beat can help you start again.
+K: Tell your doctor. A treatment change may help.
+## What is happening
+Walking is normally automatic. With Parkinson's, this automatic control can stall for a moment. The [Parkinson's Foundation](@pffreeze) lists common triggers: starting to walk, turning, doorways, a new type of floor, stress, and doing two things at once.
+For some people, freezing comes when a dose is wearing off. Write down when it happens. That pattern is useful for your doctor.
+## The four S steps
+[[pics: fstop|**Stop.** Do not push on. Stand tall. ;; fbreathe|**Sigh.** Take one deep breath out. ;; fshift|**Shift.** Move your weight from one foot to the other. ;; fstep|**Step.** Take one big step, as if over a line.]]
+## Find the cue that works for you
+A cue gives your brain a different way to start a step. A [review of 33 studies](@cosen) found that cues can help people start walking, turn, and take longer steps. It also found that no single cue works for everyone. So try several with a physical therapist.
+- **See it.** Step over a strip of tape, a crack in the sidewalk, or a laser line from a cane.
+- **Hear it.** Count, hum, or walk to a song with a clear beat.
+- **Feel it.** Rock gently from side to side before the first step.
+- **Think it.** Say "big step" to yourself.
+## Set up your home
+Put strips of colored tape across the floor where you often get stuck. Make sure the tape lies flat. Clear narrow spots. Plan wide turns in the kitchen and bathroom.
+## If you are the one standing next to them
+Stay calm and wait a few seconds. Do not pull or push. That can cause a fall. Offer one cue only, such as your foot placed sideways to step over, or a slow count of "one, two, three."
+[[call|Do not wait with this|Freezing raises the risk of falling. Call your doctor if it is new, happens more often, or has led to a fall. Ask for a referral to a physical therapist who knows Parkinson's.]]
+@@getting-up-bed-chair-car
+title: Getting up: bed, chair, and car
+teaser: Break each move into small steps and let momentum do the work.
+alt: A person sits on the edge of a bed with both feet on the floor.
+sheet: Getting up, step by step | three step cards for bed, chair, and car
+S: Getting up is hard when several movements must happen at once. Break the move into steps. Finish one step before you begin the next.
+K: Scoot, lean, push: this order works for most chairs.
+K: Pause at the edge of the bed before you stand.
+K: In a car, sit first. Then bring in your legs.
+## Out of a chair
+The [Parkinson's Foundation](@pfmove) suggests these steps. Therapists often say "nose over toes."
+[[pics: sit1|**Scoot** to the edge of the seat. Feet flat, a little apart. ;; sit2|**Lean** forward, nose over toes, and push on the armrests. ;; sit3|**Stand** tall. Wait a moment before you walk.]]
+To sit down, back up until your legs touch the chair. Reach for the armrests. Then lower yourself slowly. A higher seat with armrests makes both moves easier.
+## Out of bed
+Turning over is a known problem in Parkinson's. In a [study with body sensors](@mirel), people with more advanced disease turned less at night. A few steps make it easier.
+[[pics: bedroll|**Roll.** Bend your knees. Turn your head, arms, and knees to one side together. ;; bedsit|**Sit.** Let your feet slide off the edge as you push up with your arms. Pause here. ;; standpause|**Stand.** Hold on to something stable. Wait before the first step.]]
+Low blood pressure can make you dizzy when you stand up. Sit on the edge for a minute first. If you feel lightheaded, sit back down.
+These changes from the [Foundation's home safety list](@pfhome) also help:
+- Set the bed at a height where your feet touch the floor.
+- Use a light comforter and skip the top sheet.
+- Avoid flannel sheets and nightwear. They stick to each other.
+- Ask an occupational therapist about a bed rail or bed pole.
+## Into and out of the car
+[[pics: carsit|**Sit first.** Back up to the seat, sit down, and then bring your legs in.]]
+- Park where the door can open all the way and the ground is flat.
+- Hold the door frame or the seat. An open door can move.
+- To get out, turn both legs out first. Then scoot, lean, and push.
+[[call|Ask for hands-on training|A physical or occupational therapist can practice these moves with you and your care partner. Ask for a referral if you need to be pulled up, if you have fallen, or if your helper's back hurts.]]
+@@hands-and-handwriting
+title: Hands, buttons, and bigger letters
+teaser: Practice on lined paper can bring your letters back to size.
+alt: A sheet of lined paper with large loops and a thick purple pen.
+sheet: Big letters practice sheet | wide lines to print again and again
+S: Parkinson's can make your handwriting small and cramped. Thinking "big" helps while you write. Regular practice may help too, though the research is still thin.
+K: Use lined paper and aim for the top line.
+K: Take a break before the letters shrink.
+K: Bigger writing may be slower. That is fine.
+## Why letters shrink
+Doctors call it micrographia. The brain changes that make steps smaller also make pen strokes smaller. Often the letters shrink toward the end of the line.
+Attention can help. In a [brain imaging study](@wu), handwriting got better when people paid close attention to it.
+## What practice can do
+A [2023 review](@gard) found only a few small studies on handwriting training. They suggest that practice may improve letter size. In [one trial](@nack), people wrote bigger after training, but their strokes were slower and less smooth. So decide what matters to you: a signature that fits, or a grocery list you can read.
+Stronger hands alone did not make writing bigger in a [small study](@bryant). Practice the writing itself.
+## Five tips for easier writing
+These tips come from the [Parkinson's Foundation](@pfwrite) and from everyday practice.
+- Sit upright at a table. Rest your forearm.
+- Write when your medicine is working well.
+- Use paper with wide lines. Touch the top line with every tall letter.
+- Try a thick pen or a foam grip.
+- Say the word out loud as you write it. Stop and rest after each line.
+[[pics: bigwrite|**Big loops** warm up your hand before you write. ;; handopen|**Open and close.** Spread your fingers wide, then make a loose fist. ;; pegs|**Clothespins** train your pinch. Clip them on and take them off.]]
+The two hand exercises are a warm-up. They do not replace writing practice.
+## When writing gets too hard
+Typing or dictation on your phone or computer can take over. That is not giving up. It is a tool.
+If your signature has changed, tell your bank. The Foundation suggests asking your lawyer about signed and witnessed samples, so your signature stays valid on important papers.
+[[call|Who can help|An occupational therapist can look at your grip, your table, and your pen. See a doctor soon if only one hand gets weak suddenly, or if you also have a drooping face or slurred speech. Those can be signs of a stroke. Call 911.]]
+@@keep-things-moving
+title: Keep things moving
+teaser: Practical ways to relieve constipation, and when to call the doctor.
+alt: A bowl of fruit and vegetables, a glass of water, and a bowl of prunes on a table.
+sheet: Two-week bowel diary | bring it to your next appointment
+S: Constipation is one of the most common problems in Parkinson's, and it can be treated. Start with fluids, fiber, movement, and a steady routine. If that is not enough, ask about a laxative. You do not have to wait it out.
+K: Parkinson's slows the gut. It is not your fault.
+K: Add fiber slowly, and only with enough to drink.
+K: Blood, fever, vomiting, or steady belly pain need a doctor right away.
+## Why it happens
+Parkinson's affects the nerves of the gut, so everything moves more slowly. Some medicines add to the problem. So do sitting a lot and drinking too little. Constipation often begins years before the first tremor, as the [Parkinson's Foundation](@pfcon) explains.
+Doctors usually speak of constipation when you have fewer than three bowel movements a week, hard stools, or a lot of straining.
+## Four things to try first
+[[pics: water|**Drink.** The Foundation suggests 48 to 64 ounces a day, unless your doctor limits your fluids. ;; fiber|**Fiber.** Fruit, vegetables, beans, bran, whole grains, and prunes. Go slowly to avoid gas. ;; walk|**Move.** Daily activity helps the gut along. ;; stool|**Take time.** Sit after breakfast. A small footstool brings your knees up.]]
+Warm drinks in the morning help some people. And when you feel the urge, go. Waiting makes stools harder.
+## When food is not enough
+Many people need a laxative, at least for a while. In the U.S., [specialist guidelines](@aga) for long-lasting constipation give their strongest support to polyethylene glycol, a powder you mix with water, and to several prescription medicines. Those guidelines are not written for Parkinson's alone. For people with nerve diseases, a [Cochrane review](@todd) found that the evidence is still weak.
+So do not guess. Ask your doctor or pharmacist which product fits you, how to take it, and how long. Fiber powders need plenty of fluid and are not a good choice if you drink little or have trouble swallowing.
+You may read about stool transplants. The studies so far show [short-lived effects and are too small](@fmt) to recommend them.
+## Why it is worth fixing
+Constipation can cause pain, take away your appetite, and put pressure on the bladder. Some people also notice that their medicine works less evenly. Tell your doctor if you see that link.
+[[call|See a doctor right away|The [National Institutes of Health](@niddk) lists these warning signs: bleeding or blood in your stool, constant belly pain, no gas passing, vomiting, fever, low back pain, or weight loss without trying. Sudden, severe constipation is not typical of Parkinson's and needs a check.]]
