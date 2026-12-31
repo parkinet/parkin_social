@@ -7,8 +7,8 @@ sit2|The person leans far forward, hands on the chair, nose over toes.
 sit3|The person stands tall in front of the chair.
 wallpush|A person leans against a wall with both hands and bends the elbows.
 heelraise|A person stands on tiptoe with both hands on a counter.
-shift|A person stands with feet apart and shifts weight from side to side.
-sidestep|A person takes a big step sideways along a counter.
+shift|Seen from behind: a person stands at a counter with both hands on it and shifts weight from side to side.
+sidestep|Seen from behind: a person takes a big step sideways with both hands on the counter.
 arcfeet|Footprints form a wide half circle.
 fstop|A person stands still in front of a doorway.
 fbreathe|The person breathes out in front of the doorway.

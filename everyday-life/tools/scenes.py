@@ -64,9 +64,9 @@ def wallpush(): return R((60,70,110,120))+rect(480,0,120,h,STL)+rect(480,0,8,h,'
 @st
 def heelraise(): return R((60,60,110,120))+rect(420,238,180,182,WHITE)+rect(404,224,196,18,CEDL)+P(330,408,3.35,'d',ff=(3,0),nf=(-1,0),ft=-32,nt=-32,fh=(22,55),nh=(21,56))
 @st
-def shift(): return R()+rect(0,236,600,18,CEDL)+rect(0,254,600,150,WHITE)+P(300,430,3.4,'a',view='f',hip=(6,48),ff=(12,0),nf=(-15,2),fh=(26,55),nh=(-14,55))+path('M250 90 H350 M326 70 L350 90 L326 110',PET,10,x='stroke-linecap="round" stroke-linejoin="round"')
+def shift(): return R()+rect(0,236,600,18,CEDL)+rect(0,254,600,150,WHITE)+P(300,430,3.4,'a',view='b',hip=(6,48),ff=(12,0),nf=(-15,2),fh=(34,59),nh=(-23,59))+path('M240 50 H360 M264 30 L240 50 L264 70 M336 30 L360 50 L336 70',PET,10,x='stroke-linecap="round" stroke-linejoin="round"')
 @st
-def sidestep(): return R()+rect(0,236,600,18,CEDL)+rect(0,254,600,150,WHITE)+P(290,430,3.4,'f',view='b',hip=(0,48),ff=(19,0),nf=(-10,0),fh=(22,56),nh=(-22,56))
+def sidestep(): return R()+rect(0,236,600,18,CEDL)+rect(0,254,600,150,WHITE)+P(290,430,3.4,'f',view='b',hip=(0,48),ff=(19,0),nf=(-10,0),fh=(29,59),nh=(-29,59))+path('M250 50 H350 M326 30 L350 50 L326 70',PET,10,x='stroke-linecap="round" stroke-linejoin="round"')
 @st
 def arcfeet(): return rect(0,0,w,h,'#D9B48C')+''.join(rect(0,k,w,3,'#C49A70') for k in range(40,450,44))+''.join(feet(300+170*math.cos(math.radians(a)),385-250*math.sin(math.radians(a)),90-a-90+0,1.05) for a in(170,130,90,50,10))+path('M130 420 Q130 60 300 60',PET,0)
 @st
