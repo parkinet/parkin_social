@@ -187,7 +187,7 @@ function psp_pfeiler( $n, $klein ) {
 		$h  = $n[ $k ] * $hmax / $max;
 		$y  = $boden - $h;
 		$m  = $x + $b / 2;
-		$tx = $h < ( $klein ? 52 : 80 ) ? array( '#20242A', -( $klein ? 52 : 84 ) ) : array( $tc, 0 );
+		$tx = $h < ( $klein ? 52 : 80 ) ? array( '#20242A', -( $klein ? 64 : 94 ) ) : array( $tc, 0 );
 		$hint .= $r( $m - $pf / 2, $lauf, $pf, $y - $lauf, '#7A4A2E' ) . $r( $m - $pf / 2, $lauf, $pf * .27, $y - $lauf, '#96603D' ) . $r( $m - $pf / 2 - 6, $y - 9, $pf + 12, 9, '#5B6A80' );
 		if ( $tx[1] ) { // niedriger Pfeiler: Beschriftung als Schild darüber
 			$sh    = $klein ? 40 : 62;

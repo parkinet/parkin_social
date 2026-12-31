@@ -34,6 +34,7 @@ class DB { public $posts = 'p'; public $postmeta = 'm'; public $f;
 		$o = array(); foreach ( $d[ $this->f ] as $k => $v ) { $o[] = (object) array( 'wert' => $k, 'n' => $v ); } return $o; } }
 $GLOBALS['wpdb'] = new DB();
 $GLOBALS['ev'] = in_array( 'schief', $argv, true ) ? array( 1 => 140, 2 => 60, 3 => 12, 4 => 2 ) : array( 1 => 52, 2 => 56, 3 => 39, 4 => 25 );
+if ( ! in_array( 'schief', $argv, true ) ) { $P[3] = array( 'ps_study', 'A long official title', array( 'ps_reg_id' => 'NCT06680830', 'ps_phase' => 'Phase 2', 'ps_enrollment' => '150' ) ); }
 $modul = dirname( __DIR__ ) . '/plugin/module/';
 require $modul . 'parkin-social-porch.php';
 foreach ( $GLOBALS['ab']['init'] as $f ) { $f(); }
