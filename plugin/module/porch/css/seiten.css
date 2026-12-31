@@ -30,8 +30,16 @@
 .pspt .pspt-blaettern .page-numbers.current,.pspt .psf-seiten span{background:#2B3240;color:#FFFFFF}
 .pspt .pspt-blaettern .page-numbers.dots{border-color:transparent;min-width:24px;padding:0}
 /* Listen ohne Strich davor */
-.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark) li,.pspt .bd li:has(>label,>button){padding-left:0;margin-bottom:0}
-.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark) li::before,.pspt .bd li:has(>label,>button)::before{content:none}
+.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark,.pssf-g) li,.pspt .bd li:has(>label,>button){padding-left:0;margin-bottom:0}
+.pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark,.pssf-g) li::before,.pspt .bd li:has(>label,>button)::before{content:none}
+/* Nummerierte Listen behalten ihre Zahlen */
+.pspt .bd ol:not([class])>li{list-style:decimal;padding-left:6px}
+.pspt .bd ol:not([class]){padding-left:26px}
+.pspt .bd ol:not([class])>li::before{content:none}
+@media (min-width:1000px){.pspt .bd .pssf-g{grid-template-columns:repeat(3,1fr)}}
+.pspt .bd .pssf-g figcaption span{color:#7A4A2E;font-size:16px}
+.pspt .bd .pssf-g figure{border-radius:10px;background:#EEF5F7}
+.pspt .bd .calmpark button{min-height:48px}
 /* Studien und Publikationen */
 .pspt .psf-filter{gap:16px;margin:0 0 26px;padding:24px;background:#EEF5F7}
 .pspt .psf-filter label{font-size:17px;font-weight:700}
@@ -83,6 +91,8 @@
 .pspt .psw-lage h2{font-size:26px}
 }
 @media (max-width:600px){
+.pspt .psv-player{aspect-ratio:auto;min-height:260px;padding:24px 16px}
+.pspt .psv-player .psv-load{padding:12px 20px}
 .pspt .psf-filter{padding:18px 16px}
 .pspt .psf-filter :is(label,button){width:100%}
 .pspt .bd :is(p,li,h2,h3,a){overflow-wrap:break-word}
