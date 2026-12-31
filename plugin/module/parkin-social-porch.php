@@ -4,7 +4,7 @@
  * Neun dynamische Blöcke parkinsocial/porch-*, die zusammen die Startseite ergeben. Der Handlauf verbindet
  * die Abschnitte, deshalb gilt die Reihenfolge aus dem Muster parkinsocial/porch-startseite.
  * Bühnenbilder und Text liegen in porch/teile/, Zahlen und Listen kommen bei jedem Aufruf aus der Datenbank.
- * Version: 0.1.0
+ * Version: 0.1.1
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -77,7 +77,7 @@ function psp_kurztitel( $schluessel ) {
 		'NCT06944522' => 'Bemdaneprocel (exPDite-2)',
 		'NCT06680830' => "NEU-411 in early Parkinson's (NEULARK)",
 		'CtVaAzKh6-o' => "Alzheimer's. Parkinson's. Dementia. What the GLP-1 research actually shows",
-		'9W74uTnCqD0' => "How One Woman Smelled Parkinson's Disease 8 Months Before Doctors",
+		'q7HRFhNdrgU' => 'Is Voice AI Really Detecting Parkinson Disease? The Age Bias Problem',
 		'Hng99DwdGnI' => "Deep Brain Stimulation (DBS) for Parkinson's Disease: Continuous vs. Adaptive",
 	);
 	return $t[ $schluessel ] ?? '';
@@ -98,7 +98,7 @@ function psp_datum( $iso ) {
 function psp_videos() {
 	// Zuerst die ausgesuchten, dann mit den neuesten auffüllen.
 	$ids = array();
-	foreach ( array( 'CtVaAzKh6-o', '9W74uTnCqD0', 'Hng99DwdGnI' ) as $yt ) {
+	foreach ( array( 'CtVaAzKh6-o', 'q7HRFhNdrgU', 'Hng99DwdGnI' ) as $yt ) {
 		$ids = array_merge( $ids, get_posts( array( 'post_type' => 'ps_video', 'post_status' => 'publish', 'numberposts' => 1, 'fields' => 'ids', 'meta_key' => 'ps_youtube_id', 'meta_value' => $yt ) ) );
 	}
 	if ( count( $ids ) < 3 ) {

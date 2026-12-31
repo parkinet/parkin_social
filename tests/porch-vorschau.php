@@ -16,7 +16,7 @@ $P = array(
 	2 => array( 'ps_study', 'A long official title', array( 'ps_reg_id' => 'NCT06944522', 'ps_phase' => 'Phase 3', 'ps_enrollment' => '102' ) ),
 	3 => array( 'ps_study', 'Not in the short list: A Trial of Something in Adults With Parkinson&#8217;s Disease', array( 'ps_reg_id' => 'NCT00000000', 'ps_phase' => '', 'ps_enrollment' => '' ) ),
 	11 => array( 'ps_video', 'ALZHEIMER', array( 'ps_youtube_id' => 'CtVaAzKh6-o', 'ps_duration' => '699', 'ps_evidence_label' => 'Published studies', 'ps_channel' => 'Susan Brian MD' ) ),
-	12 => array( 'ps_video', 'How', array( 'ps_youtube_id' => '9W74uTnCqD0', 'ps_duration' => '634', 'ps_evidence_label' => 'Published studies', 'ps_channel' => 'Lo-Fi Cozy Vibes' ) ),
+	12 => array( 'ps_video', 'How', array( 'ps_youtube_id' => 'q7HRFhNdrgU', 'ps_duration' => '233', 'ps_evidence_label' => 'Published studies', 'ps_channel' => 'JMIR Publications' ) ),
 	13 => array( 'ps_video', 'DBS', array( 'ps_youtube_id' => 'Hng99DwdGnI', 'ps_duration' => '3548', 'ps_evidence_label' => 'Expert opinion', 'ps_channel' => "Neuro Challenge Foundation for Parkinson's" ) ),
 );
 function get_posts( $a ) {
