@@ -50,3 +50,9 @@ header[id="header"],footer[id="footer"],.psb-foot{display:none!important}
 .pspr-menu summary{padding:0 12px}
 }
 @media print{.pspr-nav,.pspr-menu,.pspr-skip{display:none}}
+/* Cookie-Hinweis von Blocksy: lesbare Farben, große Knöpfe */
+body .cookie-notification>*{background:#FFFFFF;color:#20242A;border-top:3px solid #2B3240;border-radius:0}
+body .cookie-notification .ct-cookies-content,body .cookie-notification p{font:400 17px/1.5 "Atkinson Hyperlegible Next",Arial,sans-serif;color:#20242A}
+body .cookie-notification a{color:#00596A;text-decoration:underline}
+body .cookie-notification .ct-button{min-height:48px;padding:0 24px;border:2px solid #2B3240;border-radius:10px;font:700 17px/1.2 "Atkinson Hyperlegible Next",Arial,sans-serif;background:#FFFFFF;color:#2B3240}
+body .cookie-notification .ct-cookies-accept-button,body .cookie-notification .ct-button:is(:hover,:focus-visible){background:#2B3240;color:#FFFFFF}
