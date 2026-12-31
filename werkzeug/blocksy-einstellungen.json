@@ -237,7 +237,7 @@
             "text-transform": "CT_CSS_SKIP_RULE",
             "text-decoration": "CT_CSS_SKIP_RULE"
         },
-        "formInputHeight": 56,
+        "formInputHeight": 52,
         "formFieldBorderRadius": 10,
         "formBorderSize": 2,
         "formBorderColor": {
