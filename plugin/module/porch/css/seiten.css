@@ -32,6 +32,13 @@
 /* Listen ohne Strich davor */
 .pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark,.pssf-g) li,.pspt .bd li:has(>label,>button){padding-left:0;margin-bottom:0}
 .pspt .bd :is(.psw-top,.psv-g,.psv-meta,.pspt-artikel,.psk-chips,.pspt-blaettern,.calmpark,.pssf-g) li::before,.pspt .bd li:has(>label,>button)::before{content:none}
+/* Artikelliste mit Bild, Kästen und Knöpfe in Artikeln */
+.pspt .pspt-artikel .mit-bild{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start}
+.pspt .pspt-artikel .mit-bild img{width:100%;height:auto;aspect-ratio:1216/832;object-fit:cover;display:block}
+.pspt .pspt-artikel .mit-bild p:last-child{margin-bottom:0}
+.psp.pspt .wp-block-group .ks{display:none}
+.pspt .bd .wp-block-group .pspt-h{margin-top:0}
+.pspt .bd .wp-block-button__link{display:inline-flex;align-items:center;min-height:52px;padding:8px 24px;border-radius:10px;font-size:18px;font-weight:700}
 /* Nummerierte Listen behalten ihre Zahlen */
 .pspt .bd ol:not([class])>li{list-style:decimal;padding-left:6px}
 .pspt .bd ol:not([class]){padding-left:26px}
@@ -91,6 +98,7 @@
 .pspt .psw-lage h2{font-size:26px}
 }
 @media (max-width:600px){
+.pspt .pspt-artikel .mit-bild{grid-template-columns:1fr;gap:14px}
 .pspt .psv-player{aspect-ratio:auto;min-height:260px;padding:24px 16px}
 .pspt .psv-player .psv-load{padding:12px 20px}
 .pspt .psf-filter{padding:18px 16px}

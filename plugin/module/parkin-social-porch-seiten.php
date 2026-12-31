@@ -3,7 +3,7 @@
  * Unterseiten im Stil „Hauseingang“ (Redesign B): Research, Videos, Stories und alle übrigen Seiten.
  * Greift nur, wenn pspr_aktiv() zustimmt (Schalter in parkin-social-porch-rahmen.php). Inhalte bleiben unverändert,
  * nur Vorlage und Gestaltung wechseln. Bühnenbilder liegen in porch/teile/.
- * Version: 0.1.0
+ * Version: 0.1.1
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -194,7 +194,8 @@ function pspt_liste() {
 	$l     = '';
 	while ( have_posts() ) {
 		the_post();
-		$l .= '<li class="trow"><h2 class="h3"><a href="' . esc_url( get_permalink() ) . '">' . esc_html( html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' ) ) . '</a></h2><p class="sm">' . esc_html( psp_datum( get_the_date( 'Y-m-d' ) ) ) . '</p><p>' . esc_html( html_entity_decode( wp_strip_all_tags( get_the_excerpt() ), ENT_QUOTES, 'UTF-8' ) ) . '</p></li>';
+		$bild = has_post_thumbnail() ? get_the_post_thumbnail( null, 'medium_large', array( 'alt' => '', 'loading' => 'lazy', 'sizes' => '(max-width: 600px) 90vw, 240px' ) ) : '';
+		$l .= '<li class="trow' . ( $bild ? ' mit-bild' : '' ) . '">' . $bild . '<div><h2 class="h3"><a href="' . esc_url( get_permalink() ) . '">' . esc_html( html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' ) ) . '</a></h2><p class="sm">' . esc_html( psp_datum( get_the_date( 'Y-m-d' ) ) ) . '</p><p>' . esc_html( html_entity_decode( wp_strip_all_tags( get_the_excerpt() ), ENT_QUOTES, 'UTF-8' ) ) . '</p></div></li>';
 	}
 	$leer = is_404() ? 'This page does not exist, or it has moved. The search below covers the whole site.' : 'There are no articles here yet.';
 	return pspt_kopf( $titel ) . pspt_inhalt( $l ? '<ul class="pspt-artikel">' . $l . '</ul>' . pspt_blaettern() : '<p class="big">' . $leer . '</p>', 'pspt-weit' ) . pspt_ende();

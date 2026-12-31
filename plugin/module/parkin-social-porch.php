@@ -4,7 +4,7 @@
  * Neun dynamische Blöcke parkinsocial/porch-*, die zusammen die Startseite ergeben. Der Handlauf verbindet
  * die Abschnitte, deshalb gilt die Reihenfolge aus dem Muster parkinsocial/porch-startseite.
  * Bühnenbilder und Text liegen in porch/teile/, Zahlen und Listen kommen bei jedem Aufruf aus der Datenbank.
- * Version: 0.2.0
+ * Version: 0.2.1
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -225,10 +225,12 @@ function psp_werte( $name ) {
 		case 'topics':
 			$t = psp_themen();
 			if ( '' === $t ) { return null; }
-			$echt = (bool) get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'category_name' => 'everyday-life', 'numberposts' => 1, 'fields' => 'ids' ) );
-			return array( 'themen' => $t, 'hinweis' => $echt ? '' : '<p class="sample">Sample topics, only visible to editors. These articles are not written yet.</p>' );
+			$k    = get_term_by( 'slug', 'everyday-life', 'category' );
+			$n    = $k ? (int) $k->count : 0;
+			return array( 'themen' => $t, 'hinweis' => $n ? ( $n > 4 ? '<p><a class="lk" href="' . esc_url( get_term_link( $k ) ) . '">See all ' . $n . ' everyday articles</a></p>' : '' ) : '<p class="sample">Sample topics, only visible to editors. These articles are not written yet.</p>' );
 		case 'care':
-			return array( 'hinweis' => '<p class="sample">These articles are on the way.</p>', 'url_calmpark' => $seite( '/breathing-exercises/' ) );
+			$b = get_page_by_path( 'care-partners-pull-up-a-seat', OBJECT, 'post' );
+			return array( 'hinweis' => $b && 'publish' === $b->post_status ? '<p><a class="lk" href="' . esc_url( get_permalink( $b ) ) . '">Read the article for care partners</a></p>' : '<p class="sample">These articles are on the way.</p>', 'url_calmpark' => $seite( '/breathing-exercises/' ) );
 		case 'videos':
 			$z = psp_zaehlen( 'ps_video', 'ps_evidence_label' );
 			$n = (int) wp_count_posts( 'ps_video' )->publish;
