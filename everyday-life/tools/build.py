@@ -49,7 +49,7 @@ def cols(row,n):
     c=''.join('<!-- wp:column -->\n<div class="wp-block-column">%s\n%s</div>\n<!-- /wp:column -->'%(img('step-'+k,ALT[k]),P(t)) for k,t in row)
     c+=''.join('<!-- wp:column -->\n<div class="wp-block-column"></div>\n<!-- /wp:column -->' for _ in range(n-len(row)))
     return '<!-- wp:columns {"className":"ps-steps"} -->\n<div class="wp-block-columns ps-steps">%s</div>\n<!-- /wp:columns -->'%c
-def media(k,alt,inner,w,cls): return '<!-- wp:media-text {"mediaId":{{id:%s}},"mediaType":"image","mediaWidth":%d,"className":"%s"} -->\n<div class="wp-block-media-text is-stacked-on-mobile %s" style="grid-template-columns:%d%% auto"><figure class="wp-block-media-text__media"><img src="{{src:%s}}" alt="%s" class="wp-image-{{id:%s}} size-full"/></figure><div class="wp-block-media-text__content">%s</div></div>\n<!-- /wp:media-text -->'%(k,w,cls,cls,w,k,html.escape(alt),k,inner)
+def media(k,alt,inner,w,cls): return '<!-- wp:media-text {"mediaId":{{id:%s}},"mediaType":"image","mediaWidth":%d,"className":"%s","style":{"spacing":{"margin":{"top":"24px","bottom":"32px"}}}} -->\n<div class="wp-block-media-text is-stacked-on-mobile %s" style="margin-top:24px;margin-bottom:32px;grid-template-columns:%d%% auto"><figure class="wp-block-media-text__media"><img src="{{src:%s}}" alt="%s" class="wp-image-{{id:%s}} size-full"/></figure><div class="wp-block-media-text__content">%s</div></div>\n<!-- /wp:media-text -->'%(k,w,cls,cls,w,k,html.escape(alt),k,inner)
 out=[]
 for a in arts:
     refs=[];o=[P('<strong>%s</strong>'%inl(a['S'],refs),'ps-lead')]
@@ -82,6 +82,14 @@ for a in arts:
     o.append(H('Sources'));o.append(UL(['%s <a href="%s">%s</a>'%(e(SRC[k][0]).rstrip(),html.escape(SRC[k][1]),re.sub(r'^https?://(www\.)?','',SRC[k][1]).split('?')[0] if 'doi.org' in SRC[k][1] else re.sub(r'^https?://(www\.)?([^/]+).*',r'\2',SRC[k][1])) for k in refs]))
     o.append(box(P('<strong>Not yet medically reviewed.</strong> We wrote this article from the sources above. A medical professional has not checked it yet. Last updated: December 31, 2026. Illustrations: parkin.social.')+P('Information, not advice. Please talk with your doctor before you change medicine, food, or exercise.'),'#EEF5F7','ps-note'))
     c='\n\n'.join(o)
+    LK={"elements":{"link":{"color":{"text":"#00596A"}}}}
+    def lp(m):
+        if '<a ' not in m[0]:return m[0]
+        k=m[2] or '';at=json.dumps(({"className":k} if k else {})|{"style":LK},separators=(',',':'))
+        return '<!-- wp:paragraph %s -->\n<p class="%s">%s</p>\n<!-- /wp:paragraph -->'%(at,(k+' has-link-color').strip(),m[3])
+    c=re.sub(r'<!-- wp:paragraph( \{"className":"([^"]*)"\})? -->\n<p[^>]*>(.*?)</p>\n<!-- /wp:paragraph -->',lp,c,flags=re.S)
+    def ll(m):return m[0] if '<a ' not in m[0] else m[0].replace('<!-- wp:list -->\n<ul class="wp-block-list">','<!-- wp:list %s -->\n<ul class="wp-block-list has-link-color">'%json.dumps({"style":LK},separators=(',',':')))
+    c=re.sub(r'<!-- wp:list -->.*?<!-- /wp:list -->',ll,c,flags=re.S)
     out.append(dict(slug=a['slug'],title=e(a['title']),excerpt=e(a['teaser']),alt=a['alt'],content=c,words=len(re.sub('<[^>]+>',' ',c).split()),refs=len(refs)))
     w=len(a['teaser'].split())
     if w>14:warn.append((a['slug'],'teaser',w))
