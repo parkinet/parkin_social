@@ -5,7 +5,7 @@
  *   vorschau: Besucher sehen die bisherige Seite. Angemeldete mit Bearbeitungsrecht sehen nach /?porch=1 alles im neuen
  *             Stil, bis sie /?porch=0 aufrufen. Der Entwurf mit dem Block parkinsocial/porch-hero zeigt sich immer neu.
  *   live:     alle Seiten im neuen Stil. aus: überall die bisherige Seite.
- * Version: 0.2.0
+ * Version: 0.2.1
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -61,8 +61,10 @@ function pspr_links( $l, $liste = false ) {
 	return $o;
 }
 
-function pspr_logo() {
-	return '<a class="pspr-logo" href="' . esc_url( home_url( '/' ) ) . '"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path fill="#0093AD" fill-rule="evenodd" d="M4 42 V20 a18 18 0 1 1 18 18 q-4 0 -7 -1 q-4 4 -11 5 Z M22 12 a8 8 0 1 0 0 16 a8 8 0 0 0 0 -16 Z"></path><path fill="#6A33B0" d="M34 6 a8.5 7 0 1 1 -3 13.5 l-4 2.5 l1 -5 a7 7 0 0 1 6 -11 Z"></path></svg>ParkinSocial</a>';
+/** Logo mit Link zur Startseite. $ort: kopf oder fuss. Andere Module tauschen es über den Filter pspr_logo. */
+function pspr_logo( $ort = 'kopf' ) {
+	$logo = '<a class="pspr-logo" href="' . esc_url( home_url( '/' ) ) . '"><svg viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path fill="#0093AD" fill-rule="evenodd" d="M4 42 V20 a18 18 0 1 1 18 18 q-4 0 -7 -1 q-4 4 -11 5 Z M22 12 a8 8 0 1 0 0 16 a8 8 0 0 0 0 -16 Z"></path><path fill="#6A33B0" d="M34 6 a8.5 7 0 1 1 -3 13.5 l-4 2.5 l1 -5 a7 7 0 0 1 6 -11 Z"></path></svg>ParkinSocial</a>';
+	return (string) apply_filters( 'pspr_logo', $logo, $ort );
 }
 
 function pspr_kopf() {
@@ -81,7 +83,7 @@ function pspr_fuss() {
 		'Privacy'      => '/privacy-policy/',
 		'Legal notice' => '/legal-notice/',
 	);
-	return '<footer class="pspr-fuss"><div class="pspr-in"><div>' . pspr_logo()
+	return '<footer class="pspr-fuss"><div class="pspr-in"><div>' . pspr_logo( 'fuss' )
 		. '<p class="pspr-satz">Our content does not replace advice from your doctor. Never change your medication on your own.</p>'
 		. '<p>Independent. No industry sponsors. Grew out of a Parkinson&#8217;s self-help group. Not yet medically reviewed.</p>'
 		. '<p>The English edition of <a href="https://parkiwissen.de">ParkiWissen</a>. &copy; ' . esc_html( gmdate( 'Y' ) ) . ' ParkinSocial</p></div>'
