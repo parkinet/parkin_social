@@ -256,7 +256,7 @@ K: Stress builds up slowly. Learn your own warning signs.
 K: Ask for one clear thing, not for "help."
 K: Free phone lines can point you to support near you.
 ## You may be carrying more than you think
-A [review of 66 studies](@sin) looked at what makes caregiving hard in Parkinson's. Shaking and slowness were not at the top. Changes in mood, thinking, and behavior weighed most. So did distress in the caregiver. If that is your home, your exhaustion makes sense.
+A [review of 66 studies](@sin) looked at what makes caregiving hard in Parkinson's. Movement problems play a role too. But changes in mood, thinking, and behavior weighed most. So did distress in the caregiver. If that is your home, your exhaustion makes sense.
 ## Your own warning signs
 The [National Institute on Aging](@niacare) names these, among others:
 - You are worn out, or you lie awake.
