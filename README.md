@@ -31,6 +31,13 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Schriften kommen aus `porch/fonts/`.
 - Prüfen ohne WordPress: `node tests/calmpark-fenster.mjs [Ordner für Aufnahmen]` (braucht Playwright).
 
+## DesignSet „Hauseingang“ (Farben, Schriften, Knöpfe in Blocksy, seit 31.12.2026)
+- Beschreibung des ganzen Designs: https://claude.ai/artifact/UouszndLL6FLwaYgunbbkf
+- `plugin/module/parkin-social-designset.php` macht Aleo und Atkinson Hyperlegible Next im Customizer und im Block-Editor wählbar, vom eigenen Server.
+- `werkzeug/blocksy-einstellungen.json` enthält die Blocksy-Einstellungen. Beide Gruppen sind eingespielt, „grundschrift“ nach Knuts Ja am 31.12.2026 (Option `ps_designset_grundschrift` = `an`).
+- Nur die Grundschrift zurück: Option `ps_sicherung_blocksy_20261231_grundschrift` in `theme_mods_blocksy-child` schreiben, `ps_designset_grundschrift` löschen, danach CSS und Cache wie unten erneuern.
+- Zurück: Option `ps_sicherung_blocksy_20261231` in `theme_mods_blocksy-child` schreiben, `do_action('blocksy:dynamic-css:refresh-caches')` in einem eigenen Aufruf, WP Super Cache leeren.
+
 ## Logo „Das p am Handlauf“ (seit 31.12.2026 live für alle Besucher)
 - `plugin/module/parkin-social-logo.php` und Ordner `logo/`: Kopf, Fuß, Website-Icon, Browserfarbe, Teilen-Bild der Startseite.
 - Schalter: Option `ps_logo_modus` = `vorschau` (Standard), `live` oder `aus`. In der Vorschau sehen Angemeldete mit Bearbeitungsrecht nach `/?logo=1` das neue Logo, `/?logo=0` schaltet zurück.
