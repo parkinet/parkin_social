@@ -6,7 +6,7 @@ function add_filter( $h, $f, $p = 10, $n = 1 ) { $GLOBALS['F'][ $h ][] = $f; } f
 function apply_filters( $h, $w, ...$a ) { foreach ( $GLOBALS['F'][ $h ] ?? array() as $f ) { $w = $f( $w, ...$a ); } return $w; }
 function get_option( $k, $d = false ) { return 'ps_logo_modus' === $k ? $GLOBALS['G']['modus'] : $d; }
 function current_user_can() { return $GLOBALS['G']['darf']; } function is_admin() { return $GLOBALS['G']['admin']; } function is_front_page() { return $GLOBALS['G']['front']; }
-function did_action() { return 1; } function is_ssl() { return true; } function get_current_blog_id() { return 1; }
+function did_action() { return 1; } function get_theme_mod() { return 7166; } function is_ssl() { return true; } function get_current_blog_id() { return 1; }
 function plugins_url( $p ) { return 'https://parkin.social/wp-content/plugins/parkin-social-funktionen/module/' . $p; }
 function home_url( $p = '' ) { return 'https://parkin.social' . $p; } function esc_url( $s ) { return $s; } function esc_html( $s ) { return $s; }
 function get_term_by() { return false; } function is_post_type_archive() { return false; } function is_singular() { return false; } function is_tax() { return false; } function is_page() { return false; } function is_category() { return false; }
@@ -27,6 +27,8 @@ $G['modus'] = 'aus'; soll( ! $neu(), 'aus' );
 $G['modus'] = 'live'; $G['darf'] = false; $_COOKIE = array(); soll( $neu(), 'live gilt für Besucher' );
 soll( str_contains( pspr_logo(), '#2B3240' ) && str_contains( pspr_logo( 'fuss' ), '#6CC3CF' ), 'Farbe im Kopf, helle Fassung im Fuß' );
 soll( str_contains( $icon( 32 ), 'favicon-32' ) && str_contains( $icon( 180 ), 'app-symbol-180' ) && str_contains( $icon( 512 ), 'app-symbol-512' ) && 'alt.png' === $icon( 32, 4 ), 'Icon-Größen, andere Websites unberührt' );
+$bild = fn( $id, $k = 'default-logo' ) => apply_filters( 'wp_get_attachment_image_attributes', array( 'src' => 'alt.png', 'srcset' => 'x', 'class' => $k ), (object) array( 'ID' => $id ) );
+soll( str_contains( $bild( 7166 )['src'], 'logo-farbe.png' ) && ! isset( $bild( 7166 )['srcset'] ) && 'alt.png' === $bild( 1 )['src'] && 'alt.png' === $bild( 7166, 'wp-image' )['src'], 'Logo im ausgeblendeten Blocksy-Kopf, andere Bilder unberührt' );
 soll( '#FFFFFF' === apply_filters( 'option_ntz_marke', array( 'theme_color' => '#E84855' ) )['theme_color'], 'Browserfarbe' );
 $G['front'] = false; soll( 'x' === apply_filters( 'wpseo_opengraph_image', 'x' ), 'Teilen-Bild nur auf der Startseite' );
 foreach ( $F['wp_enqueue_scripts'] as $i => $f ) { if ( $i > 0 ) { $f(); } }
