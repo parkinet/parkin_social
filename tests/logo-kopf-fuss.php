@@ -29,6 +29,9 @@ soll( str_contains( pspr_logo(), '#2B3240' ) && str_contains( pspr_logo( 'fuss' 
 soll( str_contains( $icon( 32 ), 'favicon-32' ) && str_contains( $icon( 180 ), 'app-symbol-180' ) && str_contains( $icon( 512 ), 'app-symbol-512' ) && 'alt.png' === $icon( 32, 4 ), 'Icon-Größen, andere Websites unberührt' );
 $bild = fn( $id, $k = 'default-logo' ) => apply_filters( 'wp_get_attachment_image_attributes', array( 'src' => 'alt.png', 'srcset' => 'x', 'class' => $k ), (object) array( 'ID' => $id ) );
 soll( str_contains( $bild( 7166 )['src'], 'logo-farbe.png' ) && ! isset( $bild( 7166 )['srcset'] ) && 'alt.png' === $bild( 1 )['src'] && 'alt.png' === $bild( 7166, 'wp-image' )['src'], 'Logo im ausgeblendeten Blocksy-Kopf, andere Bilder unberührt' );
+$org = apply_filters( 'wpseo_schema_organization', array( 'name' => 'x', 'logo' => array( '@id' => 'y', 'url' => 'alt.png', 'contentUrl' => 'alt.png' ) ) );
+soll( str_contains( $org['logo']['url'], 'logo-farbe.png' ) && $org['logo']['url'] === $org['logo']['contentUrl'] && 'y' === $org['logo']['@id'] && 'x' === $org['name'], 'Logo in den strukturierten Daten' );
+soll( array( 'name' => 'x' ) === apply_filters( 'wpseo_schema_organization', array( 'name' => 'x' ) ), 'ohne Logo bleibt die Organisation unverändert' );
 soll( '#FFFFFF' === apply_filters( 'option_ntz_marke', array( 'theme_color' => '#E84855' ) )['theme_color'], 'Browserfarbe' );
 $G['front'] = false; soll( 'x' === apply_filters( 'wpseo_opengraph_image', 'x' ), 'Teilen-Bild nur auf der Startseite' );
 foreach ( $F['wp_enqueue_scripts'] as $i => $f ) { if ( $i > 0 ) { $f(); } }
