@@ -44,6 +44,7 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Steht auf dem Server auf `live`. Zurück: Option auf `aus`, dann WP Super Cache leeren. Sicherung des Kopf-Moduls: `parkin-social-porch-rahmen.php.bak-20261231-logo`.
 - Gespeicherte Einstellungen bleiben unverändert, das Modul filtert nur die Ausgabe. Das Logo im Kopf kommt über den Filter `pspr_logo` aus `parkin-social-porch-rahmen.php`.
 - Der ausgeblendete Blocksy-Kopf liefert ebenfalls das neue Logo (`logo-farbe.png`), weil die Console es dort täglich ausliest.
+- Die strukturierten Daten (Yoast, Organisation) nennen ebenfalls `logo-farbe.png`.
 - Prüfen ohne WordPress: `php tests/logo-kopf-fuss.php`. Prüfsummen: `werkzeug/logo-dateien.md5`.
 - Schrift im Logo: Aleo (SIL Open Font License), in Pfade umgewandelt.
 

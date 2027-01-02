@@ -6,7 +6,7 @@
  *             bis sie /?logo=0 aufrufen.
  *   live:     neues Logo für alle. aus: überall das bisherige.
  * Gespeicherte Einstellungen (Website-Icon, Markenfarben, Yoast) bleiben unverändert, die Ausgabe wird nur gefiltert.
- * Version: 0.1.1
+ * Version: 0.1.2
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -82,6 +82,16 @@ add_filter( 'wp_get_attachment_image_attributes', function ( $attr, $bild = null
 	unset( $attr['srcset'], $attr['sizes'] );
 	return $attr;
 }, 20, 2 );
+
+// Logo der Organisation in den strukturierten Daten (Yoast), das Suchmaschinen lesen.
+add_filter( 'wpseo_schema_organization', function ( $d ) {
+	if ( ! pslg_aktiv() || ! is_array( $d ) || ! is_array( $d['logo'] ?? null ) || ! file_exists( __DIR__ . '/logo/logo-farbe.png' ) ) { return $d; }
+	$d['logo']['url'] = $d['logo']['contentUrl'] = pslg_url( 'logo-farbe.png' );
+	$d['logo']['width'] = 1200;
+	$d['logo']['height'] = 215;
+	$d['logo']['caption'] = 'parkin.social';
+	return $d;
+}, 20 );
 
 add_action( 'wp_footer', function () {
 	if ( pslg_vorschau() ) { echo '<p class="pspr-hinweis">Vorschau des neuen Logos, nur für Angemeldete. <a href="' . esc_url( home_url( '/?logo=0' ) ) . '">Bisheriges Logo zeigen</a></p>'; }
