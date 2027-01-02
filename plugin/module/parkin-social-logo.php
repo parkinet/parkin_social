@@ -6,7 +6,7 @@
  *             bis sie /?logo=0 aufrufen.
  *   live:     neues Logo für alle. aus: überall das bisherige.
  * Gespeicherte Einstellungen (Website-Icon, Markenfarben, Yoast) bleiben unverändert, die Ausgabe wird nur gefiltert.
- * Version: 0.1.0
+ * Version: 0.1.1
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -74,6 +74,14 @@ foreach ( array( 'wpseo_opengraph_image', 'wpseo_twitter_image' ) as $pslg_h ) {
 	add_filter( $pslg_h, function ( $url ) { return is_front_page() && pslg_aktiv() ? pslg_url( 'teilen-1200x630.png' ) : $url; }, 20 );
 }
 unset( $pslg_h );
+
+// Der ausgeblendete Blocksy-Kopf enthält noch das bisherige Logo. Die Console liest es dort täglich aus (Klasse default-logo).
+add_filter( 'wp_get_attachment_image_attributes', function ( $attr, $bild = null ) {
+	if ( is_admin() || ! $bild || (int) $bild->ID !== (int) get_theme_mod( 'custom_logo' ) || false === strpos( $attr['class'] ?? '', 'default-logo' ) || ! pslg_aktiv() ) { return $attr; }
+	$attr['src'] = pslg_url( 'logo-farbe.png' );
+	unset( $attr['srcset'], $attr['sizes'] );
+	return $attr;
+}, 20, 2 );
 
 add_action( 'wp_footer', function () {
 	if ( pslg_vorschau() ) { echo '<p class="pspr-hinweis">Vorschau des neuen Logos, nur für Angemeldete. <a href="' . esc_url( home_url( '/?logo=0' ) ) . '">Bisheriges Logo zeigen</a></p>'; }
