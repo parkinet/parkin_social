@@ -47,6 +47,13 @@ Code und Inhalte für parkin.social, die englische Ausgabe von ParkiWissen (Word
 - Prüfen ohne WordPress: `php tests/logo-kopf-fuss.php`. Prüfsummen: `werkzeug/logo-dateien.md5`.
 - Schrift im Logo: Aleo (SIL Open Font License), in Pfade umgewandelt.
 
+## Teilen-Bilder „Hauseingang“ (seit 2.1.2027)
+- `plugin/module/parkin-social-teilenbild-haus.php` und Ordner `teilenbild/`: ergänzt die Anfrage an den Bilddienst (api.parkiwissen.de, Aufbau `haus`) um Farben aus der Blocksy-Palette, Logo und Bild.
+- Schalter: Option `ps_teilenbild_haus` = `aus` (Standard) oder `live`. Erst auf `live` stellen, wenn der Bilddienst den Aufbau `haus` kennt.
+- Ändern sich Palette oder Logo, erneuert das Modul alle Teilen-Bilder von selbst, höchstens 8 alle 10 Minuten.
+- Zurück: `pstb_zurueck( $id )` stellt das vorige Bild eines Beitrags wieder her (Meta `ps_teilenbild_alt`). Dafür zuerst den Schalter auf `aus` stellen.
+- Stand: `/wp-json/parkinsocial/v1/teilenbilder-stand` nennt nur Zahlen. Prüfsummen: `werkzeug/teilenbild-dateien.md5`.
+
 ## Regeln
 - Deutsch in Kommentaren und Commit-Nachrichten, Englisch (en_US) auf der Seite.
 - Keine Geheimnisse ins Repo.
