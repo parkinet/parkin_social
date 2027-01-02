@@ -3,7 +3,7 @@
  * Unterseiten im Stil „Hauseingang“ (Redesign B): Research, Videos, Stories und alle übrigen Seiten.
  * Greift nur, wenn pspr_aktiv() zustimmt (Schalter in parkin-social-porch-rahmen.php). Inhalte bleiben unverändert,
  * nur Vorlage und Gestaltung wechseln. Bühnenbilder liegen in porch/teile/.
- * Version: 0.1.1
+ * Version: 0.1.2
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -157,8 +157,6 @@ function pspt_einzeln() {
 	$id  = get_the_ID();
 	$typ = get_post_type();
 	if ( 'page' === $typ && has_block( 'parkinsocial/porch-hero' ) ) { return apply_filters( 'the_content', get_the_content() ); }
-	// Die Vorlesen-Leiste ist deutsch beschriftet und liest mit deutscher Stimme. Auf der englischen Seite bleibt sie weg.
-	remove_filter( 'the_content', 'parkin_vorlesen_inhalt', 5 );
 	$html  = apply_filters( 'the_content', get_the_content() );
 	$titel = html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' );
 	if ( 'post' === $typ ) {
