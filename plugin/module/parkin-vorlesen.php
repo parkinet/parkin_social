@@ -30,7 +30,7 @@ function parkin_vorlesen_assets() {
 	?>
 <style>
 .pv-leiste{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 32px;padding:16px 18px;background:#EEF5F7}
-.pv-leiste [hidden],.pv-leiste[hidden]{display:none}
+.pv-leiste [hidden],.pv-leiste[hidden]{display:none!important}
 .pv-leiste .pv-knopf{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;min-width:120px;padding:0 24px;border:0;border-radius:10px;background:#2B3240;color:#FFFFFF;font:inherit;font-size:18px;font-weight:700;line-height:1.2;cursor:pointer}
 .pv-leiste .pv-stopp{background:#FFFFFF;color:#2B3240;box-shadow:inset 0 0 0 2px #2B3240}
 .pv-leiste .pv-knopf:hover{background:#00596A;color:#FFFFFF}
